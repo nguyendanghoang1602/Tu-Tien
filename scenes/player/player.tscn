@@ -1,0 +1,49 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/player/player.gd" id="1_dovo2"]
+[ext_resource type="SpriteFrames" path="res://resources/player/player_animations.tres" id="2_gmlin"]
+[ext_resource type="PackedScene" path="res://scenes/effects/sword_slash_effect.tscn" id="2_lvxji"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lvxji"]
+size = Vector2(14, 10)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_p47bc"]
+size = Vector2(32, 28)
+
+[node name="Player" type="CharacterBody2D" unique_id=1501178298]
+texture_filter = 1
+collision_layer = 2
+motion_mode = 1
+script = ExtResource("1_dovo2")
+sword_slash_scene = ExtResource("2_lvxji")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2000820010]
+texture_filter = 1
+sprite_frames = ExtResource("2_gmlin")
+animation = &"idle_down"
+autoplay = "idle_down"
+offset = Vector2(0, -25)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=841085238]
+position = Vector2(0, -3)
+shape = SubResource("RectangleShape2D_lvxji")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1386035781]
+process_callback = 0
+limit_left = -320
+limit_top = -288
+limit_right = 1600
+limit_bottom = 1280
+limit_smoothed = true
+position_smoothing_enabled = true
+position_smoothing_speed = 6.0
+
+[node name="AttackArea" type="Area2D" parent="." unique_id=295480503]
+position = Vector2(0, 10)
+collision_layer = 0
+collision_mask = 8
+monitorable = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AttackArea" unique_id=963829120]
+shape = SubResource("RectangleShape2D_p47bc")
+disabled = true

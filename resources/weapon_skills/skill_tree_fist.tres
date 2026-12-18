@@ -1,0 +1,201 @@
+[gd_resource type="Resource" script_class="WeaponSkillTree" format=3]
+
+[ext_resource type="Script" path="res://scripts/weapon_skills/weapon_skill_tree.gd" id="1_6aw03"]
+[ext_resource type="Script" path="res://scripts/weapon_skills/weapon_skill_data.gd" id="2_4nqbk"]
+[ext_resource type="Script" path="res://scripts/equipment/equipment_stats.gd" id="3_m13t5"]
+
+[sub_resource type="Resource" id="Resource_gqdv3"]
+script = ExtResource("3_m13t5")
+physical_damage = 3.8
+
+[sub_resource type="Resource" id="Resource_nuc8k"]
+script = ExtResource("2_4nqbk")
+skill_id = &"fist_basic_1"
+display_name = "Iron Knuckles"
+weapon_category = 4
+passive_stats_per_rank = SubResource("Resource_gqdv3")
+description = "Basic foundation upgrade strengthening core fist strikes."
+
+[sub_resource type="Resource" id="Resource_pwfkq"]
+script = ExtResource("3_m13t5")
+attack_speed = 0.06
+
+[sub_resource type="Resource" id="Resource_hp5fh"]
+script = ExtResource("2_4nqbk")
+skill_id = &"fist_basic_2"
+display_name = "Rapid Rhythm"
+weapon_category = 4
+prerequisite_skill_id = &"fist_basic_1"
+required_weapon_level = 5
+passive_stats_per_rank = SubResource("Resource_pwfkq")
+description = "Basic foundation upgrade strengthening core fist strikes."
+
+[sub_resource type="Resource" id="Resource_1cki7"]
+script = ExtResource("3_m13t5")
+magical_damage = 3.0
+
+[sub_resource type="Resource" id="Resource_vur5p"]
+script = ExtResource("2_4nqbk")
+skill_id = &"fist_basic_3"
+display_name = "Qi Palm Burst"
+weapon_category = 4
+prerequisite_skill_id = &"fist_basic_2"
+required_weapon_level = 10
+passive_stats_per_rank = SubResource("Resource_1cki7")
+description = "Basic foundation upgrade strengthening core fist strikes."
+
+[sub_resource type="Resource" id="Resource_1h4tn"]
+script = ExtResource("2_4nqbk")
+skill_id = &"fist_active_1"
+display_name = "Dragon Fist"
+skill_type = 1
+weapon_category = 4
+spiritual_energy_cost = 26.0
+cooldown = 3.4
+damage_coefficient = 1.9
+vfx_type = &"dragon_fist"
+description = "Active fist technique dealing 190% damage for 26 Qi."
+
+[sub_resource type="Resource" id="Resource_wlgsv"]
+script = ExtResource("2_4nqbk")
+skill_id = &"fist_active_2"
+display_name = "Mountain Breaking Punch"
+skill_type = 1
+weapon_category = 4
+prerequisite_skill_id = &"fist_basic_1"
+required_weapon_level = 10
+spiritual_energy_cost = 38.0
+cooldown = 5.2
+damage_coefficient = 2.45
+vfx_type = &"mountain_punch"
+description = "Active fist technique dealing 245% damage for 38 Qi."
+
+[sub_resource type="Resource" id="Resource_jjdu4"]
+script = ExtResource("2_4nqbk")
+skill_id = &"fist_active_3"
+display_name = "Qi Shockwave Palm"
+skill_type = 1
+weapon_category = 4
+prerequisite_skill_id = &"fist_basic_1"
+required_weapon_level = 18
+spiritual_energy_cost = 30.0
+cooldown = 4.0
+damage_coefficient = 2.0
+vfx_type = &"dragon_fist"
+description = "Active fist technique dealing 200% damage for 30 Qi."
+
+[sub_resource type="Resource" id="Resource_2hey0"]
+script = ExtResource("3_m13t5")
+hp_bonus = 55
+hp_regen = 1.2
+
+[sub_resource type="Resource" id="Resource_hw376"]
+script = ExtResource("2_4nqbk")
+skill_id = &"fist_passive_1"
+display_name = "Tempered Meridians"
+skill_type = 2
+weapon_category = 4
+prerequisite_skill_id = &"fist_basic_1"
+required_weapon_level = 5
+passive_stats_per_rank = SubResource("Resource_2hey0")
+description = "Passive cultivation art granting permanent bonuses while wielding a fist."
+
+[sub_resource type="Resource" id="Resource_xvo8q"]
+script = ExtResource("3_m13t5")
+move_speed_bonus = 8.0
+
+[sub_resource type="Resource" id="Resource_mfnh4"]
+script = ExtResource("2_4nqbk")
+skill_id = &"fist_passive_2"
+display_name = "Fleet Footwork"
+skill_type = 2
+weapon_category = 4
+prerequisite_skill_id = &"fist_basic_1"
+required_weapon_level = 15
+passive_stats_per_rank = SubResource("Resource_xvo8q")
+description = "Passive cultivation art granting permanent bonuses while wielding a fist."
+
+[sub_resource type="Resource" id="Resource_c3ohu"]
+script = ExtResource("3_m13t5")
+crit_chance = 0.04
+crit_damage = 0.08
+
+[sub_resource type="Resource" id="Resource_u6ifv"]
+script = ExtResource("2_4nqbk")
+skill_id = &"fist_passive_3"
+display_name = "Explosive Qi Core"
+skill_type = 2
+weapon_category = 4
+prerequisite_skill_id = &"fist_basic_1"
+required_weapon_level = 25
+passive_stats_per_rank = SubResource("Resource_c3ohu")
+description = "Passive cultivation art granting permanent bonuses while wielding a fist."
+
+[sub_resource type="Resource" id="Resource_gsn11"]
+script = ExtResource("3_m13t5")
+attack_speed = 0.06
+defense = 4.0
+
+[sub_resource type="Resource" id="Resource_h14u3"]
+script = ExtResource("2_4nqbk")
+skill_id = &"fist_advanced_1"
+display_name = "Eight-Trigram Palm"
+skill_type = 3
+weapon_category = 4
+prerequisite_skill_id = &"fist_active_1"
+required_weapon_level = 20
+max_rank = 3
+spiritual_energy_cost = 42.0
+cooldown = 5.8
+damage_coefficient = 2.55
+passive_stats_per_rank = SubResource("Resource_gsn11")
+vfx_type = &"fist_advanced"
+description = "Advanced fist secret art blending passive mastery and active burst."
+
+[sub_resource type="Resource" id="Resource_oj04o"]
+script = ExtResource("3_m13t5")
+physical_damage = 7.0
+move_speed_bonus = 6.0
+
+[sub_resource type="Resource" id="Resource_ni66n"]
+script = ExtResource("2_4nqbk")
+skill_id = &"fist_advanced_2"
+display_name = "Shattering Step"
+skill_type = 3
+weapon_category = 4
+prerequisite_skill_id = &"fist_active_1"
+required_weapon_level = 30
+max_rank = 3
+spiritual_energy_cost = 45.0
+cooldown = 6.4
+damage_coefficient = 2.7
+passive_stats_per_rank = SubResource("Resource_oj04o")
+vfx_type = &"fist_advanced"
+description = "Advanced fist secret art blending passive mastery and active burst."
+
+[sub_resource type="Resource" id="Resource_0mvfj"]
+script = ExtResource("3_m13t5")
+physical_damage = 12.0
+attack_speed = 0.1
+
+[sub_resource type="Resource" id="Resource_mso47"]
+script = ExtResource("2_4nqbk")
+skill_id = &"fist_ultimate"
+display_name = "Thousand Fist Storm"
+skill_type = 4
+weapon_category = 4
+prerequisite_skill_id = &"fist_advanced_1"
+required_weapon_level = 35
+max_rank = 3
+spiritual_energy_cost = 66.0
+cooldown = 10.0
+damage_coefficient = 3.45
+passive_stats_per_rank = SubResource("Resource_0mvfj")
+vfx_type = &"fist_ultimate"
+description = "Supreme ultimate technique of the Fist Dao."
+
+[resource]
+script = ExtResource("1_6aw03")
+weapon_category = 4
+tree_name = "Fist Cultivation Skill Tree (Quyền Đạo)"
+skills = Array[ExtResource("2_4nqbk")]([SubResource("Resource_nuc8k"), SubResource("Resource_hp5fh"), SubResource("Resource_vur5p"), SubResource("Resource_1h4tn"), SubResource("Resource_wlgsv"), SubResource("Resource_jjdu4"), SubResource("Resource_hw376"), SubResource("Resource_mfnh4"), SubResource("Resource_u6ifv"), SubResource("Resource_h14u3"), SubResource("Resource_ni66n"), SubResource("Resource_mso47")])

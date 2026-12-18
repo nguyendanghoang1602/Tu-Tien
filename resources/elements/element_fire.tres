@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ElementData" format=3]
+
+[ext_resource type="Script" path="res://scripts/elements/element_data.gd" id="1_4s4s1"]
+
+[resource]
+script = ExtResource("1_4s4s1")
+element_type = 1
+display_name = "Fire"
+vn_name = "Hỏa"
+color = Color(1, 0.42, 0.18, 1)
+status_effect = 1
+bonus_damage_ratio = 0.16
+status_duration = 3.0
+strong_against = 2
+weak_against = 6
+description = "Scorches foes with persistent burning spiritual flames."

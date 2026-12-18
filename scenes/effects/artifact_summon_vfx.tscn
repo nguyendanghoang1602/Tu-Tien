@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/effects/artifact_summon_vfx.gd" id="1_asv"]
+[ext_resource type="Texture2D" path="res://assets/environments/landmarks/lantern_glow_halo.png" id="2_halo"]
+
+[node name="ArtifactSummonVfx" type="Node2D"]
+z_index = 4
+script = ExtResource("1_asv")
+
+[node name="HaloSprite" type="Sprite2D" parent="."]
+texture_filter = 1
+texture = ExtResource("2_halo")
+
+[node name="ArtifactSprite" type="Sprite2D" parent="."]
+texture_filter = 1

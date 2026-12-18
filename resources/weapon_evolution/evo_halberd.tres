@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="EvolutionData" format=3]
+
+[ext_resource type="Script" path="res://scripts/progression/evolution_data.gd" id="1_0n2xo"]
+
+[resource]
+script = ExtResource("1_0n2xo")
+chain_id = &"evo_halberd"
+target_category_id = 3
+stage_names = PackedStringArray("Bronze Halberd", "Spirit Halberd", "Mystic Crescent Halberd", "Heaven Splitter Halberd", "Immortal Sky Halberd")
+stage_vn_names = PackedStringArray("Đồng Kích", "Linh Kích", "Huyền Nguyệt Kích", "Phương Thiên Kích", "Tiên Khung Kích")
+stage_rarities = PackedInt32Array(0, 1, 2, 4, 5)
+stage_required_levels = PackedInt32Array(1, 10, 20, 30, 40)
+stage_required_refinements = PackedInt32Array(0, 2, 4, 6, 8)
+stage_required_realms = PackedInt32Array(1, 1, 2, 3, 4)
+stage_material_costs = PackedInt32Array(0, 120, 260, 480, 800)
+stage_required_quest_flags = PackedStringArray("", "", "", "", "")
+awakening_required_refinement = 6
+awakening_required_realm = 3
+awakening_skill_name = "Heavenly Halberd Sovereign Array"
+awakening_aura_color = Color(0.84, 0.56, 1, 1)

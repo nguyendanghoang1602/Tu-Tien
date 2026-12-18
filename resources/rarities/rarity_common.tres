@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="RarityData" format=3]
+
+[ext_resource type="Script" path="res://scripts/progression/rarity_data.gd" id="1_sv832"]
+
+[resource]
+script = ExtResource("1_sv832")
+frame_color = Color(0.5, 0.56, 0.62, 1)
+refinement_base_success_rate = 0.92

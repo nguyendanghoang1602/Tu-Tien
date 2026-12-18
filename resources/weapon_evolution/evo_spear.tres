@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="EvolutionData" format=3]
+
+[ext_resource type="Script" path="res://scripts/progression/evolution_data.gd" id="1_ontwb"]
+
+[resource]
+script = ExtResource("1_ontwb")
+chain_id = &"evo_spear"
+target_category_id = 2
+stage_names = PackedStringArray("Steel Spear", "Spirit Lance", "Mystic Dragon Spear", "Heaven Piercer", "Immortal Void Spear")
+stage_vn_names = PackedStringArray("Cương Thương", "Linh Thương", "Huyền Long Thương", "Phá Thiên Thương", "Tiên Hư Thương")
+stage_rarities = PackedInt32Array(0, 1, 2, 4, 5)
+stage_required_levels = PackedInt32Array(1, 10, 20, 30, 40)
+stage_required_refinements = PackedInt32Array(0, 2, 4, 6, 8)
+stage_required_realms = PackedInt32Array(1, 1, 2, 3, 4)
+stage_material_costs = PackedInt32Array(0, 120, 260, 480, 800)
+stage_required_quest_flags = PackedStringArray("", "", "", "", "")
+awakening_required_refinement = 6
+awakening_required_realm = 3
+awakening_skill_name = "Void-Piercing Dragon Descent"
+awakening_aura_color = Color(0.68, 0.76, 1, 1)

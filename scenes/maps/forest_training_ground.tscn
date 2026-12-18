@@ -5,10 +5,15 @@
 [ext_resource type="Texture2D" path="res://assets/environments/props/lotus_plant.png" id="2_6pprk"]
 [ext_resource type="Texture2D" path="res://assets/environments/props/small_grass_decoration.png" id="3_kaav5"]
 [ext_resource type="Texture2D" path="res://assets/environments/props/cultivation_stone_platform.png" id="4_vyh6h"]
+[ext_resource type="Texture2D" path="res://assets/environments/landmarks/sect_courtyard_medallion.png" id="5_cew13"]
 [ext_resource type="Texture2D" path="res://assets/environments/props/ancient_stone_lantern.png" id="5_gwspa"]
+[ext_resource type="Texture2D" path="res://assets/environments/landmarks/grand_stone_staircase.png" id="6_84hby"]
 [ext_resource type="Texture2D" path="res://assets/environments/props/ancient_stone_tablet.png" id="6_mfq3s"]
+[ext_resource type="Texture2D" path="res://assets/environments/landmarks/ancient_stone_bridge.png" id="7_20ukn"]
 [ext_resource type="Texture2D" path="res://assets/environments/props/stone_guardian_pillar.png" id="7_axmdu"]
 [ext_resource type="Texture2D" path="res://assets/environments/props/pine_tree.png" id="8_kt3x7"]
+[ext_resource type="Texture2D" path="res://assets/environments/landmarks/floating_stone_platform.png" id="8_l1gw5"]
+[ext_resource type="Texture2D" path="res://assets/environments/landmarks/lantern_glow_halo.png" id="9_d8rt5"]
 [ext_resource type="Texture2D" path="res://assets/environments/props/bamboo_group.png" id="9_ib4oa"]
 [ext_resource type="Texture2D" path="res://assets/environments/props/small_tree.png" id="10_0d2s6"]
 [ext_resource type="Texture2D" path="res://assets/environments/props/large_rock.png" id="11_mbwhy"]
@@ -17,8 +22,26 @@
 [ext_resource type="Texture2D" path="res://assets/environments/props/small_bush.png" id="14_2l1sy"]
 [ext_resource type="PackedScene" path="res://scenes/player/player.tscn" id="15_kaav5"]
 [ext_resource type="Script" path="res://scripts/player/player.gd" id="16_vyh6h"]
+[ext_resource type="PackedScene" path="res://scenes/effects/sword_slash_effect.tscn" id="18_kuv52"]
 [ext_resource type="PackedScene" path="res://scenes/objects/training_dummy.tscn" id="18_mfq3s"]
 [ext_resource type="Script" path="res://scripts/combat/training_dummy.gd" id="19_axmdu"]
+[ext_resource type="PackedScene" path="res://scenes/effects/space_rift.tscn" id="19_munsd"]
+[ext_resource type="PackedScene" path="res://scenes/effects/spatial_dissolve.tscn" id="20_2l1sy"]
+[ext_resource type="PackedScene" path="res://scenes/effects/spatial_reappear.tscn" id="21_mmh0u"]
+[ext_resource type="PackedScene" path="res://scenes/effects/hit_impact_effect.tscn" id="22_mmh0u"]
+[ext_resource type="PackedScene" path="res://scenes/effects/heal_effect.tscn" id="23_6yro8"]
+[ext_resource type="PackedScene" path="res://scenes/UI/player_health_bar.tscn" id="24_6yro8"]
+[ext_resource type="Script" path="res://scripts/UI/player_health_bar.gd" id="25_grmk4"]
+[ext_resource type="PackedScene" path="res://scenes/UI/equipment/equipment_panel.tscn" id="28_grmk4"]
+[ext_resource type="Texture2D" path="res://assets/environments/landmarks/grand_sect_temple.png" id="31_hasbu"]
+[ext_resource type="Texture2D" path="res://assets/environments/landmarks/mystical_sect_portal.png" id="32_mp3sk"]
+[ext_resource type="Texture2D" path="res://assets/environments/landmarks/ancient_sect_pavilion.png" id="33_ki1t7"]
+[ext_resource type="Texture2D" path="res://assets/environments/landmarks/waterfall_cliff.png" id="34_qiheo"]
+[ext_resource type="Texture2D" path="res://assets/environments/landmarks/cherry_blossom_tree.png" id="35_5g7eb"]
+[ext_resource type="Texture2D" path="res://assets/environments/landmarks/spiritual_crystal_cluster.png" id="36_6cvvl"]
+[ext_resource type="Texture2D" path="res://assets/environments/landmarks/ambient_fog_wisp.png" id="37_epe1g"]
+[ext_resource type="Script" path="res://scripts/UI/equipment/equipment_panel.gd" id="41_twg6u"]
+[ext_resource type="Script" path="res://scripts/maps/realm_atmosphere.gd" id="42_xooi1"]
 
 [sub_resource type="ConvexPolygonShape2D" id="ConvexPolygonShape2D_mmh0u"]
 points = PackedVector2Array(-24, -46, 24, -46, 48, -28, 48, -2, 24, 12, -24, 12, -48, -2, -48, -28)
@@ -698,6 +721,69 @@ size = Vector2(20, 11)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_nft22"]
 size = Vector2(20, 11)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_d2dji"]
+size = Vector2(316, 44)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_x8cv0"]
+size = Vector2(114, 30)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_nenlt"]
+size = Vector2(114, 30)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ls76r"]
+size = Vector2(84, 36)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wyk6b"]
+size = Vector2(84, 36)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_310sg"]
+size = Vector2(20, 12)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_jvfaa"]
+size = Vector2(20, 12)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ijevn"]
+size = Vector2(20, 12)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_aun1i"]
+size = Vector2(20, 12)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gdryr"]
+size = Vector2(20, 12)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_j1nqp"]
+size = Vector2(20, 12)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5u476"]
+size = Vector2(20, 12)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yvnq3"]
+size = Vector2(20, 12)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_etn1i"]
+size = Vector2(20, 12)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ryhie"]
+size = Vector2(20, 12)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bhrf5"]
+size = Vector2(24, 12)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1dx5j"]
+size = Vector2(24, 12)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_j70n0"]
+size = Vector2(24, 12)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_owhrn"]
+size = Vector2(24, 12)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6077v"]
+size = Vector2(24, 12)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_chpn0"]
+size = Vector2(24, 12)
+
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_8lpm3"]
 size = Vector2(1984, 32)
 
@@ -940,6 +1026,152 @@ position = Vector2(885, 890)
 texture = ExtResource("3_kaav5")
 offset = Vector2(0, -8)
 flip_h = true
+
+[node name="FloatingPlatform_Left" type="Sprite2D" parent="PropsBehind" unique_id=1803978872]
+texture_filter = 1
+position = Vector2(210, 44)
+texture = ExtResource("8_l1gw5")
+
+[node name="FloatingPlatform_Right" type="Sprite2D" parent="PropsBehind" unique_id=799326594]
+texture_filter = 1
+position = Vector2(1040, 20)
+texture = ExtResource("8_l1gw5")
+
+[node name="FloatingPlatform_SouthWest" type="Sprite2D" parent="PropsBehind" unique_id=1250445571]
+texture_filter = 1
+position = Vector2(-120, 760)
+scale = Vector2(1.05, 1.05)
+texture = ExtResource("8_l1gw5")
+
+[node name="CrystalGlow_01" type="Sprite2D" parent="PropsBehind" unique_id=2131422863]
+modulate = Color(0.42, 0.88, 1, 0.32)
+z_index = 2
+texture_filter = 1
+position = Vector2(452, 134)
+scale = Vector2(1.35, 1.35)
+texture = ExtResource("9_d8rt5")
+
+[node name="CrystalGlow_02" type="Sprite2D" parent="PropsBehind" unique_id=1452019046]
+modulate = Color(0.42, 0.88, 1, 0.32)
+z_index = 2
+texture_filter = 1
+position = Vector2(764, 134)
+scale = Vector2(1.35, 1.35)
+texture = ExtResource("9_d8rt5")
+
+[node name="CrystalGlow_03" type="Sprite2D" parent="PropsBehind" unique_id=1382525545]
+modulate = Color(0.42, 0.88, 1, 0.32)
+z_index = 2
+texture_filter = 1
+position = Vector2(416, 456)
+scale = Vector2(1.35, 1.35)
+texture = ExtResource("9_d8rt5")
+
+[node name="CrystalGlow_04" type="Sprite2D" parent="PropsBehind" unique_id=903261289]
+modulate = Color(0.42, 0.88, 1, 0.32)
+z_index = 2
+texture_filter = 1
+position = Vector2(798, 456)
+scale = Vector2(1.35, 1.35)
+texture = ExtResource("9_d8rt5")
+
+[node name="CrystalGlow_05" type="Sprite2D" parent="PropsBehind" unique_id=1503280978]
+modulate = Color(0.42, 0.88, 1, 0.32)
+z_index = 2
+texture_filter = 1
+position = Vector2(944, 222)
+scale = Vector2(1.35, 1.35)
+texture = ExtResource("9_d8rt5")
+
+[node name="CrystalGlow_06" type="Sprite2D" parent="PropsBehind" unique_id=1803138276]
+modulate = Color(0.42, 0.88, 1, 0.32)
+z_index = 2
+texture_filter = 1
+position = Vector2(268, 502)
+scale = Vector2(1.35, 1.35)
+texture = ExtResource("9_d8rt5")
+
+[node name="EpicCourtyardMedallion" type="Sprite2D" parent="PropsBehind" unique_id=1163781909]
+modulate = Color(1, 1, 1, 0.82)
+texture_filter = 1
+position = Vector2(608, 344)
+scale = Vector2(1.35, 1.35)
+texture = ExtResource("5_cew13")
+
+[node name="EpicGrandStaircase" type="Sprite2D" parent="PropsBehind" unique_id=26348985]
+texture_filter = 1
+position = Vector2(608, 128)
+texture = ExtResource("6_84hby")
+
+[node name="EpicAncientBridge" type="Sprite2D" parent="PropsBehind" unique_id=447478909]
+texture_filter = 1
+position = Vector2(905, 198)
+scale = Vector2(0.92, 0.92)
+texture = ExtResource("7_20ukn")
+
+[node name="@Sprite2D@2" type="Sprite2D" parent="PropsBehind" unique_id=1802056747]
+texture_filter = 1
+position = Vector2(210, 44)
+texture = ExtResource("8_l1gw5")
+
+[node name="@Sprite2D@3" type="Sprite2D" parent="PropsBehind" unique_id=934288534]
+texture_filter = 1
+position = Vector2(1040, 20)
+texture = ExtResource("8_l1gw5")
+
+[node name="@Sprite2D@4" type="Sprite2D" parent="PropsBehind" unique_id=82434221]
+texture_filter = 1
+position = Vector2(-120, 760)
+scale = Vector2(1.05, 1.05)
+texture = ExtResource("8_l1gw5")
+
+[node name="@Sprite2D@7" type="Sprite2D" parent="PropsBehind" unique_id=643159788]
+modulate = Color(0.42, 0.88, 1, 0.32)
+z_index = 2
+texture_filter = 1
+position = Vector2(452, 134)
+scale = Vector2(1.35, 1.35)
+texture = ExtResource("9_d8rt5")
+
+[node name="@Sprite2D@8" type="Sprite2D" parent="PropsBehind" unique_id=909979636]
+modulate = Color(0.42, 0.88, 1, 0.32)
+z_index = 2
+texture_filter = 1
+position = Vector2(764, 134)
+scale = Vector2(1.35, 1.35)
+texture = ExtResource("9_d8rt5")
+
+[node name="@Sprite2D@9" type="Sprite2D" parent="PropsBehind" unique_id=1776088684]
+modulate = Color(0.42, 0.88, 1, 0.32)
+z_index = 2
+texture_filter = 1
+position = Vector2(416, 456)
+scale = Vector2(1.35, 1.35)
+texture = ExtResource("9_d8rt5")
+
+[node name="@Sprite2D@10" type="Sprite2D" parent="PropsBehind" unique_id=1870889164]
+modulate = Color(0.42, 0.88, 1, 0.32)
+z_index = 2
+texture_filter = 1
+position = Vector2(798, 456)
+scale = Vector2(1.35, 1.35)
+texture = ExtResource("9_d8rt5")
+
+[node name="@Sprite2D@11" type="Sprite2D" parent="PropsBehind" unique_id=1982756453]
+modulate = Color(0.42, 0.88, 1, 0.32)
+z_index = 2
+texture_filter = 1
+position = Vector2(944, 222)
+scale = Vector2(1.35, 1.35)
+texture = ExtResource("9_d8rt5")
+
+[node name="@Sprite2D@12" type="Sprite2D" parent="PropsBehind" unique_id=749785262]
+modulate = Color(0.42, 0.88, 1, 0.32)
+z_index = 2
+texture_filter = 1
+position = Vector2(268, 502)
+scale = Vector2(1.35, 1.35)
+texture = ExtResource("9_d8rt5")
 
 [node name="SolidProps" type="Node2D" parent="." unique_id=1525443399]
 z_index = 1
@@ -1894,6 +2126,12 @@ position = Vector2(608, 590)
 collision_layer = 2
 motion_mode = 1
 script = ExtResource("16_vyh6h")
+sword_slash_scene = ExtResource("18_kuv52")
+space_rift_scene = ExtResource("19_munsd")
+spatial_dissolve_scene = ExtResource("20_2l1sy")
+spatial_reappear_scene = ExtResource("21_mmh0u")
+hit_impact_scene = ExtResource("22_mmh0u")
+heal_effect_scene = ExtResource("23_6yro8")
 
 [node name="ExtPineTree_01" type="StaticBody2D" parent="SolidProps" unique_id=28819671]
 position = Vector2(-240, -160)
@@ -3771,6 +4009,313 @@ position = Vector2(704, 432)
 collision_mask = 0
 script = ExtResource("19_axmdu")
 
+[node name="MysticalPortal_North" type="Sprite2D" parent="SolidProps" unique_id=721269237]
+z_index = 1
+texture_filter = 1
+position = Vector2(608, 22)
+texture = ExtResource("32_mp3sk")
+offset = Vector2(0, -52)
+hframes = 4
+
+[node name="PortalGlow_North" type="Sprite2D" parent="SolidProps" unique_id=499052052]
+modulate = Color(0.32, 0.85, 1, 0.45)
+z_index = 2
+texture_filter = 1
+position = Vector2(608, -28)
+scale = Vector2(2.3, 2.3)
+texture = ExtResource("9_d8rt5")
+
+[node name="EpicGrandSectTemple" type="StaticBody2D" parent="SolidProps" unique_id=280488611]
+position = Vector2(608, 92)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="SolidProps/EpicGrandSectTemple" unique_id=1870864764]
+texture_filter = 1
+texture = ExtResource("31_hasbu")
+offset = Vector2(0, -104)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="SolidProps/EpicGrandSectTemple" unique_id=476923807]
+position = Vector2(0, -28)
+shape = SubResource("RectangleShape2D_d2dji")
+
+[node name="@Sprite2D@5" type="Sprite2D" parent="SolidProps" unique_id=822191048]
+z_index = 1
+texture_filter = 1
+position = Vector2(608, 56)
+texture = ExtResource("32_mp3sk")
+offset = Vector2(0, -52)
+hframes = 4
+
+[node name="@Sprite2D@6" type="Sprite2D" parent="SolidProps" unique_id=345998681]
+modulate = Color(0.32, 0.85, 1, 0.48)
+z_index = 2
+texture_filter = 1
+position = Vector2(608, 6)
+scale = Vector2(2.3, 2.3)
+texture = ExtResource("9_d8rt5")
+
+[node name="EpicPavilion_NW" type="StaticBody2D" parent="SolidProps" unique_id=1534629493]
+position = Vector2(246, 174)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="SolidProps/EpicPavilion_NW" unique_id=1340491057]
+texture_filter = 1
+texture = ExtResource("33_ki1t7")
+offset = Vector2(0, -64)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="SolidProps/EpicPavilion_NW" unique_id=1710506299]
+position = Vector2(0, -16)
+shape = SubResource("RectangleShape2D_x8cv0")
+
+[node name="EpicPavilion_NE" type="StaticBody2D" parent="SolidProps" unique_id=1701062904]
+position = Vector2(1012, 54)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="SolidProps/EpicPavilion_NE" unique_id=995183554]
+texture_filter = 1
+texture = ExtResource("33_ki1t7")
+offset = Vector2(0, -64)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="SolidProps/EpicPavilion_NE" unique_id=1044850994]
+position = Vector2(0, -16)
+shape = SubResource("RectangleShape2D_nenlt")
+
+[node name="EpicWaterfall_NW" type="StaticBody2D" parent="SolidProps" unique_id=112018471]
+position = Vector2(114, 92)
+collision_mask = 0
+
+[node name="WaterfallSprite_NW" type="Sprite2D" parent="SolidProps/EpicWaterfall_NW" unique_id=1621835815]
+texture_filter = 1
+texture = ExtResource("34_qiheo")
+offset = Vector2(0, -72)
+hframes = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="SolidProps/EpicWaterfall_NW" unique_id=2037916101]
+position = Vector2(0, -24)
+shape = SubResource("RectangleShape2D_ls76r")
+
+[node name="EpicWaterfall_NE" type="StaticBody2D" parent="SolidProps" unique_id=2020191621]
+position = Vector2(1262, 92)
+collision_mask = 0
+
+[node name="WaterfallSprite_NE" type="Sprite2D" parent="SolidProps/EpicWaterfall_NE" unique_id=1101222717]
+texture_filter = 1
+texture = ExtResource("34_qiheo")
+offset = Vector2(0, -72)
+hframes = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="SolidProps/EpicWaterfall_NE" unique_id=241076209]
+position = Vector2(0, -24)
+shape = SubResource("RectangleShape2D_wyk6b")
+
+[node name="EpicCherryBlossom_01" type="StaticBody2D" parent="SolidProps" unique_id=613935231]
+position = Vector2(382, 118)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="SolidProps/EpicCherryBlossom_01" unique_id=499229843]
+texture_filter = 1
+texture = ExtResource("35_5g7eb")
+offset = Vector2(0, -56)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="SolidProps/EpicCherryBlossom_01" unique_id=887775505]
+position = Vector2(0, -6)
+shape = SubResource("RectangleShape2D_310sg")
+
+[node name="EpicCherryBlossom_02" type="StaticBody2D" parent="SolidProps" unique_id=1196443033]
+position = Vector2(834, 118)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="SolidProps/EpicCherryBlossom_02" unique_id=594007865]
+texture_filter = 1
+texture = ExtResource("35_5g7eb")
+offset = Vector2(0, -56)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="SolidProps/EpicCherryBlossom_02" unique_id=826495830]
+position = Vector2(0, -6)
+shape = SubResource("RectangleShape2D_jvfaa")
+
+[node name="EpicCherryBlossom_03" type="StaticBody2D" parent="SolidProps" unique_id=159729772]
+position = Vector2(332, 232)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="SolidProps/EpicCherryBlossom_03" unique_id=640423924]
+texture_filter = 1
+texture = ExtResource("35_5g7eb")
+offset = Vector2(0, -56)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="SolidProps/EpicCherryBlossom_03" unique_id=2005835065]
+position = Vector2(0, -6)
+shape = SubResource("RectangleShape2D_ijevn")
+
+[node name="EpicCherryBlossom_04" type="StaticBody2D" parent="SolidProps" unique_id=2093076235]
+position = Vector2(866, 206)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="SolidProps/EpicCherryBlossom_04" unique_id=401953467]
+texture_filter = 1
+texture = ExtResource("35_5g7eb")
+offset = Vector2(0, -56)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="SolidProps/EpicCherryBlossom_04" unique_id=1621428287]
+position = Vector2(0, -6)
+shape = SubResource("RectangleShape2D_aun1i")
+
+[node name="EpicCherryBlossom_05" type="StaticBody2D" parent="SolidProps" unique_id=647356991]
+position = Vector2(170, 392)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="SolidProps/EpicCherryBlossom_05" unique_id=422756836]
+texture_filter = 1
+texture = ExtResource("35_5g7eb")
+offset = Vector2(0, -56)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="SolidProps/EpicCherryBlossom_05" unique_id=1076601926]
+position = Vector2(0, -6)
+shape = SubResource("RectangleShape2D_gdryr")
+
+[node name="EpicCherryBlossom_06" type="StaticBody2D" parent="SolidProps" unique_id=534430998]
+position = Vector2(1134, 414)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="SolidProps/EpicCherryBlossom_06" unique_id=279147763]
+texture_filter = 1
+texture = ExtResource("35_5g7eb")
+offset = Vector2(0, -56)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="SolidProps/EpicCherryBlossom_06" unique_id=653726235]
+position = Vector2(0, -6)
+shape = SubResource("RectangleShape2D_j1nqp")
+
+[node name="EpicCherryBlossom_07" type="StaticBody2D" parent="SolidProps" unique_id=76309587]
+position = Vector2(354, 608)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="SolidProps/EpicCherryBlossom_07" unique_id=1178380134]
+texture_filter = 1
+texture = ExtResource("35_5g7eb")
+offset = Vector2(0, -56)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="SolidProps/EpicCherryBlossom_07" unique_id=1164051406]
+position = Vector2(0, -6)
+shape = SubResource("RectangleShape2D_5u476")
+
+[node name="EpicCherryBlossom_08" type="StaticBody2D" parent="SolidProps" unique_id=915210963]
+position = Vector2(898, 602)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="SolidProps/EpicCherryBlossom_08" unique_id=1913236089]
+texture_filter = 1
+texture = ExtResource("35_5g7eb")
+offset = Vector2(0, -56)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="SolidProps/EpicCherryBlossom_08" unique_id=853212038]
+position = Vector2(0, -6)
+shape = SubResource("RectangleShape2D_yvnq3")
+
+[node name="EpicCherryBlossom_09" type="StaticBody2D" parent="SolidProps" unique_id=540072337]
+position = Vector2(142, -96)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="SolidProps/EpicCherryBlossom_09" unique_id=243767602]
+texture_filter = 1
+texture = ExtResource("35_5g7eb")
+offset = Vector2(0, -56)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="SolidProps/EpicCherryBlossom_09" unique_id=1346060196]
+position = Vector2(0, -6)
+shape = SubResource("RectangleShape2D_etn1i")
+
+[node name="EpicCherryBlossom_10" type="StaticBody2D" parent="SolidProps" unique_id=1847259878]
+position = Vector2(1110, -82)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="SolidProps/EpicCherryBlossom_10" unique_id=1539790304]
+texture_filter = 1
+texture = ExtResource("35_5g7eb")
+offset = Vector2(0, -56)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="SolidProps/EpicCherryBlossom_10" unique_id=1008675933]
+position = Vector2(0, -6)
+shape = SubResource("RectangleShape2D_ryhie")
+
+[node name="EpicCrystal_01" type="StaticBody2D" parent="SolidProps" unique_id=169541831]
+position = Vector2(452, 152)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="SolidProps/EpicCrystal_01" unique_id=2084960166]
+texture_filter = 1
+texture = ExtResource("36_6cvvl")
+offset = Vector2(0, -24)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="SolidProps/EpicCrystal_01" unique_id=2063068589]
+position = Vector2(0, -6)
+shape = SubResource("RectangleShape2D_bhrf5")
+
+[node name="EpicCrystal_02" type="StaticBody2D" parent="SolidProps" unique_id=374602933]
+position = Vector2(764, 152)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="SolidProps/EpicCrystal_02" unique_id=886132110]
+texture_filter = 1
+texture = ExtResource("36_6cvvl")
+offset = Vector2(0, -24)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="SolidProps/EpicCrystal_02" unique_id=2020015649]
+position = Vector2(0, -6)
+shape = SubResource("RectangleShape2D_1dx5j")
+
+[node name="EpicCrystal_03" type="StaticBody2D" parent="SolidProps" unique_id=1481601476]
+position = Vector2(416, 474)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="SolidProps/EpicCrystal_03" unique_id=742193138]
+texture_filter = 1
+texture = ExtResource("36_6cvvl")
+offset = Vector2(0, -24)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="SolidProps/EpicCrystal_03" unique_id=393080318]
+position = Vector2(0, -6)
+shape = SubResource("RectangleShape2D_j70n0")
+
+[node name="EpicCrystal_04" type="StaticBody2D" parent="SolidProps" unique_id=110728993]
+position = Vector2(798, 474)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="SolidProps/EpicCrystal_04" unique_id=132616759]
+texture_filter = 1
+texture = ExtResource("36_6cvvl")
+offset = Vector2(0, -24)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="SolidProps/EpicCrystal_04" unique_id=684021627]
+position = Vector2(0, -6)
+shape = SubResource("RectangleShape2D_owhrn")
+
+[node name="EpicCrystal_05" type="StaticBody2D" parent="SolidProps" unique_id=433725323]
+position = Vector2(944, 240)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="SolidProps/EpicCrystal_05" unique_id=1262538211]
+texture_filter = 1
+texture = ExtResource("36_6cvvl")
+offset = Vector2(0, -24)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="SolidProps/EpicCrystal_05" unique_id=747848573]
+position = Vector2(0, -6)
+shape = SubResource("RectangleShape2D_6077v")
+
+[node name="EpicCrystal_06" type="StaticBody2D" parent="SolidProps" unique_id=2025312502]
+position = Vector2(268, 520)
+collision_mask = 0
+
+[node name="Sprite2D" type="Sprite2D" parent="SolidProps/EpicCrystal_06" unique_id=716996665]
+texture_filter = 1
+texture = ExtResource("36_6cvvl")
+offset = Vector2(0, -24)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="SolidProps/EpicCrystal_06" unique_id=322196199]
+position = Vector2(0, -6)
+shape = SubResource("RectangleShape2D_chpn0")
+
 [node name="PropsForeground" type="Node2D" parent="." unique_id=365424190]
 z_index = 5
 y_sort_enabled = true
@@ -3808,6 +4353,154 @@ texture = ExtResource("3_kaav5")
 offset = Vector2(0, -8)
 flip_h = true
 
+[node name="LanternGlow_464_208" type="Sprite2D" parent="PropsForeground" unique_id=1683591950]
+modulate = Color(1, 0.78, 0.34, 0.28)
+z_index = 2
+texture_filter = 1
+position = Vector2(464, 208)
+scale = Vector2(1.25, 1.25)
+texture = ExtResource("9_d8rt5")
+
+[node name="LanternGlow_752_208" type="Sprite2D" parent="PropsForeground" unique_id=791672945]
+modulate = Color(1, 0.78, 0.34, 0.28)
+z_index = 2
+texture_filter = 1
+position = Vector2(752, 208)
+scale = Vector2(1.25, 1.25)
+texture = ExtResource("9_d8rt5")
+
+[node name="LanternGlow_500_468" type="Sprite2D" parent="PropsForeground" unique_id=844832969]
+modulate = Color(1, 0.78, 0.34, 0.28)
+z_index = 2
+texture_filter = 1
+position = Vector2(500, 468)
+scale = Vector2(1.25, 1.25)
+texture = ExtResource("9_d8rt5")
+
+[node name="LanternGlow_704_468" type="Sprite2D" parent="PropsForeground" unique_id=1812473062]
+modulate = Color(1, 0.78, 0.34, 0.28)
+z_index = 2
+texture_filter = 1
+position = Vector2(704, 468)
+scale = Vector2(1.25, 1.25)
+texture = ExtResource("9_d8rt5")
+
+[node name="FogWisp_01" type="Sprite2D" parent="PropsForeground" unique_id=2075719472]
+modulate = Color(1, 1, 1, 0.48)
+texture_filter = 1
+position = Vector2(210, -22)
+scale = Vector2(1.55, 1.55)
+texture = ExtResource("37_epe1g")
+
+[node name="FogWisp_02" type="Sprite2D" parent="PropsForeground" unique_id=1587505643]
+modulate = Color(1, 1, 1, 0.48)
+texture_filter = 1
+position = Vector2(990, -18)
+scale = Vector2(1.55, 1.55)
+texture = ExtResource("37_epe1g")
+
+[node name="FogWisp_03" type="Sprite2D" parent="PropsForeground" unique_id=335692621]
+modulate = Color(1, 1, 1, 0.48)
+texture_filter = 1
+position = Vector2(140, 290)
+scale = Vector2(1.55, 1.55)
+texture = ExtResource("37_epe1g")
+
+[node name="FogWisp_04" type="Sprite2D" parent="PropsForeground" unique_id=2120826888]
+modulate = Color(1, 1, 1, 0.48)
+texture_filter = 1
+position = Vector2(1150, 270)
+scale = Vector2(1.55, 1.55)
+texture = ExtResource("37_epe1g")
+
+[node name="FogWisp_05" type="Sprite2D" parent="PropsForeground" unique_id=978352793]
+modulate = Color(1, 1, 1, 0.48)
+texture_filter = 1
+position = Vector2(260, 740)
+scale = Vector2(1.55, 1.55)
+texture = ExtResource("37_epe1g")
+
+[node name="FogWisp_06" type="Sprite2D" parent="PropsForeground" unique_id=55383232]
+modulate = Color(1, 1, 1, 0.48)
+texture_filter = 1
+position = Vector2(960, 740)
+scale = Vector2(1.55, 1.55)
+texture = ExtResource("37_epe1g")
+
+[node name="@Sprite2D@13" type="Sprite2D" parent="PropsForeground" unique_id=847967935]
+modulate = Color(1, 0.78, 0.34, 0.28)
+z_index = 2
+texture_filter = 1
+position = Vector2(464, 208)
+scale = Vector2(1.25, 1.25)
+texture = ExtResource("9_d8rt5")
+
+[node name="@Sprite2D@14" type="Sprite2D" parent="PropsForeground" unique_id=834638342]
+modulate = Color(1, 0.78, 0.34, 0.28)
+z_index = 2
+texture_filter = 1
+position = Vector2(752, 208)
+scale = Vector2(1.25, 1.25)
+texture = ExtResource("9_d8rt5")
+
+[node name="@Sprite2D@15" type="Sprite2D" parent="PropsForeground" unique_id=227519069]
+modulate = Color(1, 0.78, 0.34, 0.28)
+z_index = 2
+texture_filter = 1
+position = Vector2(500, 468)
+scale = Vector2(1.25, 1.25)
+texture = ExtResource("9_d8rt5")
+
+[node name="@Sprite2D@16" type="Sprite2D" parent="PropsForeground" unique_id=972850129]
+modulate = Color(1, 0.78, 0.34, 0.28)
+z_index = 2
+texture_filter = 1
+position = Vector2(704, 468)
+scale = Vector2(1.25, 1.25)
+texture = ExtResource("9_d8rt5")
+
+[node name="@Sprite2D@17" type="Sprite2D" parent="PropsForeground" unique_id=1755158489]
+modulate = Color(1, 1, 1, 0.48)
+texture_filter = 1
+position = Vector2(210, -22)
+scale = Vector2(1.55, 1.55)
+texture = ExtResource("37_epe1g")
+
+[node name="@Sprite2D@18" type="Sprite2D" parent="PropsForeground" unique_id=614744045]
+modulate = Color(1, 1, 1, 0.48)
+texture_filter = 1
+position = Vector2(990, -18)
+scale = Vector2(1.55, 1.55)
+texture = ExtResource("37_epe1g")
+
+[node name="@Sprite2D@19" type="Sprite2D" parent="PropsForeground" unique_id=804175875]
+modulate = Color(1, 1, 1, 0.48)
+texture_filter = 1
+position = Vector2(140, 290)
+scale = Vector2(1.55, 1.55)
+texture = ExtResource("37_epe1g")
+
+[node name="@Sprite2D@20" type="Sprite2D" parent="PropsForeground" unique_id=978837214]
+modulate = Color(1, 1, 1, 0.48)
+texture_filter = 1
+position = Vector2(1150, 270)
+scale = Vector2(1.55, 1.55)
+texture = ExtResource("37_epe1g")
+
+[node name="@Sprite2D@21" type="Sprite2D" parent="PropsForeground" unique_id=93493529]
+modulate = Color(1, 1, 1, 0.48)
+texture_filter = 1
+position = Vector2(260, 740)
+scale = Vector2(1.55, 1.55)
+texture = ExtResource("37_epe1g")
+
+[node name="@Sprite2D@22" type="Sprite2D" parent="PropsForeground" unique_id=1602890497]
+modulate = Color(1, 1, 1, 0.48)
+texture_filter = 1
+position = Vector2(960, 740)
+scale = Vector2(1.55, 1.55)
+texture = ExtResource("37_epe1g")
+
 [node name="WorldBounds" type="StaticBody2D" parent="." unique_id=423190820]
 collision_mask = 0
 
@@ -3826,3 +4519,18 @@ shape = SubResource("RectangleShape2D_gjbif")
 [node name="RightBound" type="CollisionShape2D" parent="WorldBounds" unique_id=631707882]
 position = Vector2(1616, 496)
 shape = SubResource("RectangleShape2D_1b7yl")
+
+[node name="PlayerHealthBar" type="CanvasLayer" parent="." unique_id=673731504 instance=ExtResource("24_6yro8")]
+layer = 10
+script = ExtResource("25_grmk4")
+
+[node name="EquipmentPanel" type="CanvasLayer" parent="." unique_id=1488192436 instance=ExtResource("28_grmk4")]
+layer = 20
+visible = false
+script = ExtResource("41_twg6u")
+
+[node name="AtmosphereLayer" type="Node2D" parent="." unique_id=1632129060]
+script = ExtResource("42_xooi1")
+
+[node name="@Node2D@23" type="Node2D" parent="." unique_id=1696804924]
+script = ExtResource("42_xooi1")

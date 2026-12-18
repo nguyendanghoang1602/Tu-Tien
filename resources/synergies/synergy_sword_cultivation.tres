@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="CultivationSynergyData" format=3]
+
+[ext_resource type="Script" path="res://scripts/equipment/equipment_stats.gd" id="1_244tc"]
+[ext_resource type="Script" path="res://scripts/progression/cultivation_synergy_data.gd" id="2_h1um2"]
+
+[sub_resource type="Resource" id="Resource_gdf4k"]
+script = ExtResource("1_244tc")
+physical_damage = 10.0
+attack_speed = 0.08
+skill_effectiveness = 0.12
+
+[resource]
+script = ExtResource("2_h1um2")
+bonus_stats = SubResource("Resource_gdf4k")
+description = "Sword Cultivation Path harmonizes with Swords for sharper, faster Sword Qi."

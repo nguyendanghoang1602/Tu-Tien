@@ -1,0 +1,43 @@
+[gd_resource type="Resource" script_class="ArtifactData" format=3]
+
+[ext_resource type="Script" path="res://scripts/equipment/equipment_stats.gd" id="1_dii2w"]
+[ext_resource type="Texture2D" path="res://assets/artifacts/magical_wheel_icon.png" id="2_53ie8"]
+[ext_resource type="Script" path="res://scripts/artifacts/artifact_data.gd" id="3_cccu7"]
+[ext_resource type="Texture2D" path="res://assets/artifacts/magical_wheel_sheet.png" id="4_1ywuo"]
+
+[sub_resource type="Resource" id="Resource_38dqe"]
+script = ExtResource("1_dii2w")
+physical_damage = 1.8
+magical_damage = 2.0
+crit_chance = 0.005
+
+[sub_resource type="Resource" id="Resource_o8bt6"]
+script = ExtResource("1_dii2w")
+physical_damage = 14.0
+magical_damage = 16.0
+crit_chance = 0.1
+attack_range = 12.0
+move_speed_bonus = 16.0
+
+[resource]
+script = ExtResource("3_cccu7")
+artifact_id = &"artifact_magical_wheel"
+display_name = "Celestial Dharma Wheel"
+vn_name = "Thiên Cơ Pháp Luân"
+category = 7
+active_behavior = 7
+base_rarity = 4
+element = 10
+passive_stats = SubResource("Resource_o8bt6")
+growth_per_level = SubResource("Resource_38dqe")
+active_name = "Orbiting Dharma Blades"
+active_energy_cost = 42.0
+active_power = 38.0
+active_radius = 84.0
+icon_texture = ExtResource("2_53ie8")
+spritesheet_texture = ExtResource("4_1ywuo")
+aura_color = Color(0.76, 0.48, 1, 1)
+orbit_radius = 38.0
+orbit_speed = 3.0
+passive_description = "Spinning spatial wheel enhancing offense, mobility, critical rate, and attack reach."
+active_description = "Conjures four high-speed orbiting energy blades that slice any foe around the cultivator."

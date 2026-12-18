@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="CultivationSynergyData" format=3]
+
+[ext_resource type="Script" path="res://scripts/equipment/equipment_stats.gd" id="1_eo6xh"]
+[ext_resource type="Script" path="res://scripts/progression/cultivation_synergy_data.gd" id="2_bsmoq"]
+
+[sub_resource type="Resource" id="Resource_sk3ag"]
+script = ExtResource("1_eo6xh")
+physical_damage = 12.0
+attack_speed = 0.08
+crit_chance = 0.06
+
+[resource]
+script = ExtResource("2_bsmoq")
+synergy_id = &"synergy_sword_array"
+display_name = "Flying Sword Harmony"
+required_cultivation_path = &""
+use_artifact_category = true
+required_artifact_category = 2
+bonus_stats = SubResource("Resource_sk3ag")
+description = "Wielding a Sword alongside Flying Swords resonates both into seamless sword arrays."

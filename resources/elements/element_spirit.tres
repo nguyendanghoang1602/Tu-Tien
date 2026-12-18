@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="ElementData" format=3]
+
+[ext_resource type="Script" path="res://scripts/elements/element_data.gd" id="1_557ur"]
+
+[resource]
+script = ExtResource("1_557ur")
+color = Color(0.42, 0.88, 1, 1)
+bonus_damage_ratio = 0.16
+status_duration = 3.0
+description = "Pure cultivation qi harmonizing seamlessly with every art."

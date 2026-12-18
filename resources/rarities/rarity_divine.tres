@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="RarityData" format=3]
+
+[ext_resource type="Script" path="res://scripts/progression/rarity_data.gd" id="1_dxmhb"]
+
+[resource]
+script = ExtResource("1_dxmhb")
+tier = 6
+display_name = "Divine"
+vn_name = "Thần Phẩm"
+name_prefix = "Divine"
+color = Color(1, 0.94, 0.7, 1)
+frame_color = Color(1, 0.82, 0.4, 1)
+stat_multiplier = 3.5
+max_level = 100
+max_refinement = 20
+refinement_base_success_rate = 0.55
+spirit_eligible = true
+aura_intensity = 1.25
+enabled_in_current_version = false

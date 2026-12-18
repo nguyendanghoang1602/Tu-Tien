@@ -1,0 +1,202 @@
+[gd_resource type="Resource" script_class="WeaponSkillTree" format=3]
+
+[ext_resource type="Script" path="res://scripts/weapon_skills/weapon_skill_tree.gd" id="1_u8tck"]
+[ext_resource type="Script" path="res://scripts/weapon_skills/weapon_skill_data.gd" id="2_nx3du"]
+[ext_resource type="Script" path="res://scripts/equipment/equipment_stats.gd" id="3_mb632"]
+
+[sub_resource type="Resource" id="Resource_nlqad"]
+script = ExtResource("3_mb632")
+physical_damage = 4.0
+magical_damage = 2.0
+
+[sub_resource type="Resource" id="Resource_l3qd4"]
+script = ExtResource("2_nx3du")
+skill_id = &"sickle_basic_1"
+display_name = "Curved Edge"
+weapon_category = 7
+passive_stats_per_rank = SubResource("Resource_nlqad")
+description = "Basic foundation upgrade strengthening core sickle strikes."
+
+[sub_resource type="Resource" id="Resource_a2kfg"]
+script = ExtResource("3_mb632")
+attack_range = 5.0
+
+[sub_resource type="Resource" id="Resource_vhp0b"]
+script = ExtResource("2_nx3du")
+skill_id = &"sickle_basic_2"
+display_name = "Returning Spin"
+weapon_category = 7
+prerequisite_skill_id = &"sickle_basic_1"
+required_weapon_level = 5
+passive_stats_per_rank = SubResource("Resource_a2kfg")
+description = "Basic foundation upgrade strengthening core sickle strikes."
+
+[sub_resource type="Resource" id="Resource_0ynea"]
+script = ExtResource("3_mb632")
+attack_speed = 0.04
+
+[sub_resource type="Resource" id="Resource_k754w"]
+script = ExtResource("2_nx3du")
+skill_id = &"sickle_basic_3"
+display_name = "Shadow Tempo"
+weapon_category = 7
+prerequisite_skill_id = &"sickle_basic_2"
+required_weapon_level = 10
+passive_stats_per_rank = SubResource("Resource_0ynea")
+description = "Basic foundation upgrade strengthening core sickle strikes."
+
+[sub_resource type="Resource" id="Resource_sdu3u"]
+script = ExtResource("2_nx3du")
+skill_id = &"sickle_active_1"
+display_name = "Soul Crescent"
+skill_type = 1
+weapon_category = 7
+spiritual_energy_cost = 28.0
+cooldown = 3.8
+damage_coefficient = 1.95
+vfx_type = &"soul_crescent"
+description = "Active sickle technique dealing 195% damage for 28 Qi."
+
+[sub_resource type="Resource" id="Resource_8h1fk"]
+script = ExtResource("2_nx3du")
+skill_id = &"sickle_active_2"
+display_name = "Reaping Storm"
+skill_type = 1
+weapon_category = 7
+prerequisite_skill_id = &"sickle_basic_1"
+required_weapon_level = 10
+spiritual_energy_cost = 40.0
+cooldown = 5.6
+damage_coefficient = 2.35
+vfx_type = &"reaping_storm"
+description = "Active sickle technique dealing 235% damage for 40 Qi."
+
+[sub_resource type="Resource" id="Resource_wdymm"]
+script = ExtResource("2_nx3du")
+skill_id = &"sickle_active_3"
+display_name = "Phantom Sickle"
+skill_type = 1
+weapon_category = 7
+prerequisite_skill_id = &"sickle_basic_1"
+required_weapon_level = 18
+spiritual_energy_cost = 34.0
+cooldown = 4.6
+damage_coefficient = 2.15
+vfx_type = &"phantom_sickle"
+description = "Active sickle technique dealing 215% damage for 34 Qi."
+
+[sub_resource type="Resource" id="Resource_uurht"]
+script = ExtResource("3_mb632")
+crit_chance = 0.04
+
+[sub_resource type="Resource" id="Resource_poslj"]
+script = ExtResource("2_nx3du")
+skill_id = &"sickle_passive_1"
+display_name = "Fatal Harvest"
+skill_type = 2
+weapon_category = 7
+prerequisite_skill_id = &"sickle_basic_1"
+required_weapon_level = 5
+passive_stats_per_rank = SubResource("Resource_uurht")
+description = "Passive cultivation art granting permanent bonuses while wielding a sickle."
+
+[sub_resource type="Resource" id="Resource_l1nw7"]
+script = ExtResource("3_mb632")
+move_speed_bonus = 6.0
+elemental_damage = 0.04
+
+[sub_resource type="Resource" id="Resource_5yfv3"]
+script = ExtResource("2_nx3du")
+skill_id = &"sickle_passive_2"
+display_name = "Nether Veil"
+skill_type = 2
+weapon_category = 7
+prerequisite_skill_id = &"sickle_basic_1"
+required_weapon_level = 15
+passive_stats_per_rank = SubResource("Resource_l1nw7")
+description = "Passive cultivation art granting permanent bonuses while wielding a sickle."
+
+[sub_resource type="Resource" id="Resource_jdikc"]
+script = ExtResource("3_mb632")
+crit_damage = 0.12
+
+[sub_resource type="Resource" id="Resource_7rw5a"]
+script = ExtResource("2_nx3du")
+skill_id = &"sickle_passive_3"
+display_name = "Deep Cut"
+skill_type = 2
+weapon_category = 7
+prerequisite_skill_id = &"sickle_basic_1"
+required_weapon_level = 25
+passive_stats_per_rank = SubResource("Resource_jdikc")
+description = "Passive cultivation art granting permanent bonuses while wielding a sickle."
+
+[sub_resource type="Resource" id="Resource_elmpr"]
+script = ExtResource("3_mb632")
+physical_damage = 6.0
+crit_chance = 0.03
+
+[sub_resource type="Resource" id="Resource_k1s38"]
+script = ExtResource("2_nx3du")
+skill_id = &"sickle_advanced_1"
+display_name = "Twin Boomerang Reap"
+skill_type = 3
+weapon_category = 7
+prerequisite_skill_id = &"sickle_active_1"
+required_weapon_level = 20
+max_rank = 3
+spiritual_energy_cost = 44.0
+cooldown = 6.2
+damage_coefficient = 2.6
+passive_stats_per_rank = SubResource("Resource_elmpr")
+vfx_type = &"sickle_advanced"
+description = "Advanced sickle secret art blending passive mastery and active burst."
+
+[sub_resource type="Resource" id="Resource_2rwrw"]
+script = ExtResource("3_mb632")
+magical_damage = 7.0
+crit_damage = 0.1
+
+[sub_resource type="Resource" id="Resource_l32u4"]
+script = ExtResource("2_nx3du")
+skill_id = &"sickle_advanced_2"
+display_name = "Eclipse Spiral"
+skill_type = 3
+weapon_category = 7
+prerequisite_skill_id = &"sickle_active_1"
+required_weapon_level = 30
+max_rank = 3
+spiritual_energy_cost = 48.0
+cooldown = 6.8
+damage_coefficient = 2.75
+passive_stats_per_rank = SubResource("Resource_2rwrw")
+vfx_type = &"sickle_advanced"
+description = "Advanced sickle secret art blending passive mastery and active burst."
+
+[sub_resource type="Resource" id="Resource_dsjxo"]
+script = ExtResource("3_mb632")
+physical_damage = 11.0
+magical_damage = 11.0
+crit_chance = 0.06
+
+[sub_resource type="Resource" id="Resource_dnu1w"]
+script = ExtResource("2_nx3du")
+skill_id = &"sickle_ultimate"
+display_name = "Nether Reaping Vortex"
+skill_type = 4
+weapon_category = 7
+prerequisite_skill_id = &"sickle_advanced_1"
+required_weapon_level = 35
+max_rank = 3
+spiritual_energy_cost = 70.0
+cooldown = 10.6
+damage_coefficient = 3.55
+passive_stats_per_rank = SubResource("Resource_dsjxo")
+vfx_type = &"sickle_ultimate"
+description = "Supreme ultimate technique of the Sickle Dao."
+
+[resource]
+script = ExtResource("1_u8tck")
+weapon_category = 7
+tree_name = "Sickle Cultivation Skill Tree (Liềm Đạo)"
+skills = Array[ExtResource("2_nx3du")]([SubResource("Resource_l3qd4"), SubResource("Resource_vhp0b"), SubResource("Resource_k754w"), SubResource("Resource_sdu3u"), SubResource("Resource_8h1fk"), SubResource("Resource_wdymm"), SubResource("Resource_poslj"), SubResource("Resource_5yfv3"), SubResource("Resource_7rw5a"), SubResource("Resource_k1s38"), SubResource("Resource_l32u4"), SubResource("Resource_dnu1w")])

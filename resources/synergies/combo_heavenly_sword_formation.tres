@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="CombinationData" format=3]
+
+[ext_resource type="Script" path="res://scripts/progression/combination_data.gd" id="1_gg7s0"]
+
+[resource]
+script = ExtResource("1_gg7s0")
+radius = 140.0
+tint_color = Color(0.45, 0.9, 1, 1)
+description = "Sword + Flying Swords: Summons a radiant eight-blade Heavenly Sword Formation raining down sword qi."

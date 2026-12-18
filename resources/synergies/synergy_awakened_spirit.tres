@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="CultivationSynergyData" format=3]
+
+[ext_resource type="Script" path="res://scripts/equipment/equipment_stats.gd" id="1_4rvya"]
+[ext_resource type="Script" path="res://scripts/progression/cultivation_synergy_data.gd" id="2_lj6qc"]
+
+[sub_resource type="Resource" id="Resource_v322a"]
+script = ExtResource("1_4rvya")
+physical_damage = 18.0
+magical_damage = 18.0
+crit_damage = 0.25
+
+[resource]
+script = ExtResource("2_lj6qc")
+synergy_id = &"synergy_awakened_spirit"
+display_name = "Awakened Spirit Unison"
+required_cultivation_path = &""
+requires_awakened_spirit = true
+bonus_stats = SubResource("Resource_v322a")
+description = "An awakened weapon spirit unites with the cultivator's soul."

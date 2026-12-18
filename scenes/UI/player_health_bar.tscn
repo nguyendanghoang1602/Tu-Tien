@@ -1,0 +1,173 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/UI/player_health_bar.gd" id="1_sr83d"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_s8fb2"]
+bg_color = Color(0.09, 0.11, 0.15, 0.94)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.83, 0.65, 0.32, 1)
+shadow_color = Color(0.03, 0.04, 0.06, 0.78)
+shadow_size = 2
+shadow_offset = Vector2(2, 2)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xafe2"]
+bg_color = Color(0.14, 0.1, 0.12, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qpd1q"]
+bg_color = Color(0.76, 0.15, 0.19, 1)
+border_width_top = 2
+border_color = Color(0.95, 0.34, 0.32, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qi_bg"]
+bg_color = Color(0.08, 0.12, 0.19, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qi_fill"]
+bg_color = Color(0.18, 0.58, 0.86, 1)
+border_width_top = 2
+border_color = Color(0.48, 0.90, 1.0, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4gvly"]
+content_margin_left = 14.0
+content_margin_top = 14.0
+content_margin_right = 14.0
+content_margin_bottom = 14.0
+bg_color = Color(0.07, 0.08, 0.12, 0.9)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.82, 0.64, 0.3, 1)
+
+[node name="PlayerHealthBar" type="CanvasLayer" unique_id=673731504]
+layer = 10
+script = ExtResource("1_sr83d")
+
+[node name="RootControl" type="Control" parent="." unique_id=1105142448]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+mouse_filter = 2
+
+[node name="HpFrame" type="Panel" parent="RootControl" unique_id=1408260470]
+layout_mode = 0
+offset_left = 86.0
+offset_top = 34.0
+offset_right = 310.0
+offset_bottom = 56.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_s8fb2")
+
+[node name="HpProgressBar" type="ProgressBar" parent="RootControl/HpFrame" unique_id=168101286]
+layout_mode = 0
+offset_left = 3.0
+offset_top = 3.0
+offset_right = 221.0
+offset_bottom = 19.0
+mouse_filter = 2
+theme_override_styles/background = SubResource("StyleBoxFlat_xafe2")
+theme_override_styles/fill = SubResource("StyleBoxFlat_qpd1q")
+max_value = 1000.0
+value = 1000.0
+show_percentage = false
+
+[node name="HpLabel" type="Label" parent="RootControl/HpFrame" unique_id=1241199084]
+layout_mode = 0
+offset_left = 3.0
+offset_top = 2.0
+offset_right = 221.0
+offset_bottom = 20.0
+theme_override_font_sizes/font_size = 11
+theme_override_colors/font_color = Color(0.98, 0.95, 0.86, 1)
+theme_override_colors/font_outline_color = Color(0.07, 0.08, 0.1, 1)
+theme_override_constants/outline_size = 3
+text = "HP 1000 / 1000"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="QiFrame" type="Panel" parent="RootControl"]
+layout_mode = 0
+offset_left = 86.0
+offset_top = 58.0
+offset_right = 294.0
+offset_bottom = 78.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_s8fb2")
+
+[node name="QiProgressBar" type="ProgressBar" parent="RootControl/QiFrame"]
+layout_mode = 0
+offset_left = 3.0
+offset_top = 3.0
+offset_right = 205.0
+offset_bottom = 17.0
+mouse_filter = 2
+theme_override_styles/background = SubResource("StyleBoxFlat_qi_bg")
+theme_override_styles/fill = SubResource("StyleBoxFlat_qi_fill")
+max_value = 200.0
+value = 200.0
+show_percentage = false
+
+[node name="QiLabel" type="Label" parent="RootControl/QiFrame"]
+layout_mode = 0
+offset_left = 3.0
+offset_top = 2.0
+offset_right = 205.0
+offset_bottom = 18.0
+theme_override_font_sizes/font_size = 10
+theme_override_colors/font_color = Color(0.88, 0.97, 1.0, 1)
+theme_override_colors/font_outline_color = Color(0.05, 0.08, 0.14, 1)
+theme_override_constants/outline_size = 2
+text = "QI 200 / 200"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="WeaponHintLabel" type="Label" parent="RootControl"]
+visible = false
+layout_mode = 0
+offset_left = 20.0
+offset_top = 110.0
+offset_right = 460.0
+offset_bottom = 128.0
+mouse_filter = 2
+theme_override_font_sizes/font_size = 11
+theme_override_colors/font_color = Color(0.92, 0.84, 0.62, 0.92)
+theme_override_colors/font_outline_color = Color(0.05, 0.06, 0.1, 0.95)
+theme_override_constants/outline_size = 2
+text = ""
+
+[node name="DeathBanner" type="PanelContainer" parent="RootControl" unique_id=91941694]
+visible = false
+layout_mode = 0
+anchor_left = 0.5
+anchor_top = 0.42
+anchor_right = 0.5
+anchor_bottom = 0.42
+offset_left = -200.0
+offset_top = -42.0
+offset_right = 200.0
+offset_bottom = 42.0
+mouse_filter = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_4gvly")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="RootControl/DeathBanner" unique_id=716589904]
+layout_mode = 2
+alignment = 1
+
+[node name="DeathTitle" type="Label" parent="RootControl/DeathBanner/VBoxContainer" unique_id=1486350520]
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+theme_override_colors/font_color = Color(0.92, 0.26, 0.28, 1)
+theme_override_colors/font_outline_color = Color(0.05, 0.05, 0.07, 1)
+theme_override_constants/outline_size = 4
+text = "YOU HAVE FALLEN"
+horizontal_alignment = 1
+
+[node name="DeathSubtitle" type="Label" parent="RootControl/DeathBanner/VBoxContainer" unique_id=1469173502]
+layout_mode = 2
+theme_override_font_sizes/font_size = 13
+theme_override_colors/font_color = Color(0.92, 0.84, 0.62, 1)
+text = "Your spiritual energy has faded..."
+horizontal_alignment = 1

@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="EvolutionData" format=3]
+
+[ext_resource type="Script" path="res://scripts/progression/evolution_data.gd" id="1_sd5sj"]
+
+[resource]
+script = ExtResource("1_sd5sj")
+chain_id = &"evo_fist"
+target_category_id = 4
+stage_names = PackedStringArray("Leather Wraps", "Spirit Gauntlets", "Mystic Iron Fists", "Mountain Breaker Fists", "Immortal Saint Fists")
+stage_vn_names = PackedStringArray("Bố Quyền", "Linh Quyền", "Huyền Thiết Quyền", "Phá Sơn Quyền", "Tiên Thánh Quyền")
+stage_rarities = PackedInt32Array(0, 1, 2, 4, 5)
+stage_required_levels = PackedInt32Array(1, 10, 20, 30, 40)
+stage_required_refinements = PackedInt32Array(0, 2, 4, 6, 8)
+stage_required_realms = PackedInt32Array(1, 1, 2, 3, 4)
+stage_material_costs = PackedInt32Array(0, 120, 260, 480, 800)
+stage_required_quest_flags = PackedStringArray("", "", "", "", "")
+awakening_required_refinement = 6
+awakening_required_realm = 3
+awakening_skill_name = "Saint's Ten-Thousand Fist Aura"
+awakening_aura_color = Color(1, 0.8, 0.3, 1)

@@ -1,0 +1,199 @@
+[gd_resource type="Resource" script_class="WeaponSkillTree" format=3]
+
+[ext_resource type="Script" path="res://scripts/weapon_skills/weapon_skill_tree.gd" id="1_su2ft"]
+[ext_resource type="Script" path="res://scripts/weapon_skills/weapon_skill_data.gd" id="2_l0fo2"]
+[ext_resource type="Script" path="res://scripts/equipment/equipment_stats.gd" id="3_vv707"]
+
+[sub_resource type="Resource" id="Resource_8khgj"]
+script = ExtResource("3_vv707")
+attack_range = 6.0
+
+[sub_resource type="Resource" id="Resource_bqdh4"]
+script = ExtResource("2_l0fo2")
+skill_id = &"spear_basic_1"
+display_name = "Extended Shaft"
+weapon_category = 2
+passive_stats_per_rank = SubResource("Resource_8khgj")
+description = "Basic foundation upgrade strengthening core spear strikes."
+
+[sub_resource type="Resource" id="Resource_8m5ia"]
+script = ExtResource("3_vv707")
+physical_damage = 4.5
+
+[sub_resource type="Resource" id="Resource_yxw5s"]
+script = ExtResource("2_l0fo2")
+skill_id = &"spear_basic_2"
+display_name = "Piercing Point"
+weapon_category = 2
+prerequisite_skill_id = &"spear_basic_1"
+required_weapon_level = 5
+passive_stats_per_rank = SubResource("Resource_8m5ia")
+description = "Basic foundation upgrade strengthening core spear strikes."
+
+[sub_resource type="Resource" id="Resource_0lkkh"]
+script = ExtResource("3_vv707")
+attack_speed = 0.04
+
+[sub_resource type="Resource" id="Resource_6a0hd"]
+script = ExtResource("2_l0fo2")
+skill_id = &"spear_basic_3"
+display_name = "Lightning Flick"
+weapon_category = 2
+prerequisite_skill_id = &"spear_basic_2"
+required_weapon_level = 10
+passive_stats_per_rank = SubResource("Resource_0lkkh")
+description = "Basic foundation upgrade strengthening core spear strikes."
+
+[sub_resource type="Resource" id="Resource_3nfxv"]
+script = ExtResource("2_l0fo2")
+skill_id = &"spear_active_1"
+display_name = "Dragon Thrust"
+skill_type = 1
+weapon_category = 2
+spiritual_energy_cost = 28.0
+cooldown = 3.8
+damage_coefficient = 1.95
+vfx_type = &"dragon_thrust"
+description = "Active spear technique dealing 195% damage for 28 Qi."
+
+[sub_resource type="Resource" id="Resource_git06"]
+script = ExtResource("2_l0fo2")
+skill_id = &"spear_active_2"
+display_name = "Piercing Dragon"
+skill_type = 1
+weapon_category = 2
+prerequisite_skill_id = &"spear_basic_1"
+required_weapon_level = 10
+spiritual_energy_cost = 40.0
+cooldown = 5.8
+damage_coefficient = 2.4
+vfx_type = &"piercing_dragon"
+description = "Active spear technique dealing 240% damage for 40 Qi."
+
+[sub_resource type="Resource" id="Resource_vmpr8"]
+script = ExtResource("2_l0fo2")
+skill_id = &"spear_active_3"
+display_name = "Thunder Lunge"
+skill_type = 1
+weapon_category = 2
+prerequisite_skill_id = &"spear_basic_1"
+required_weapon_level = 18
+spiritual_energy_cost = 34.0
+cooldown = 4.6
+damage_coefficient = 2.1
+vfx_type = &"dragon_thrust"
+description = "Active spear technique dealing 210% damage for 34 Qi."
+
+[sub_resource type="Resource" id="Resource_yt3is"]
+script = ExtResource("3_vv707")
+crit_chance = 0.04
+
+[sub_resource type="Resource" id="Resource_2n8uu"]
+script = ExtResource("2_l0fo2")
+skill_id = &"spear_passive_1"
+display_name = "Eagle Eye Precision"
+skill_type = 2
+weapon_category = 2
+prerequisite_skill_id = &"spear_basic_1"
+required_weapon_level = 5
+passive_stats_per_rank = SubResource("Resource_yt3is")
+description = "Passive cultivation art granting permanent bonuses while wielding a spear."
+
+[sub_resource type="Resource" id="Resource_r7pt0"]
+script = ExtResource("3_vv707")
+move_speed_bonus = 6.0
+
+[sub_resource type="Resource" id="Resource_0f8vn"]
+script = ExtResource("2_l0fo2")
+skill_id = &"spear_passive_2"
+display_name = "Wind-Riding Stride"
+skill_type = 2
+weapon_category = 2
+prerequisite_skill_id = &"spear_basic_1"
+required_weapon_level = 15
+passive_stats_per_rank = SubResource("Resource_r7pt0")
+description = "Passive cultivation art granting permanent bonuses while wielding a spear."
+
+[sub_resource type="Resource" id="Resource_naq7n"]
+script = ExtResource("3_vv707")
+physical_damage = 5.0
+crit_damage = 0.08
+
+[sub_resource type="Resource" id="Resource_kv26x"]
+script = ExtResource("2_l0fo2")
+skill_id = &"spear_passive_3"
+display_name = "Armor Breaker"
+skill_type = 2
+weapon_category = 2
+prerequisite_skill_id = &"spear_basic_1"
+required_weapon_level = 25
+passive_stats_per_rank = SubResource("Resource_naq7n")
+description = "Passive cultivation art granting permanent bonuses while wielding a spear."
+
+[sub_resource type="Resource" id="Resource_qwcev"]
+script = ExtResource("3_vv707")
+crit_chance = 0.03
+attack_range = 8.0
+
+[sub_resource type="Resource" id="Resource_2l6l2"]
+script = ExtResource("2_l0fo2")
+skill_id = &"spear_advanced_1"
+display_name = "Coiling Dragon Rush"
+skill_type = 3
+weapon_category = 2
+prerequisite_skill_id = &"spear_active_1"
+required_weapon_level = 20
+max_rank = 3
+spiritual_energy_cost = 44.0
+cooldown = 6.4
+damage_coefficient = 2.65
+passive_stats_per_rank = SubResource("Resource_qwcev")
+vfx_type = &"spear_advanced"
+description = "Advanced spear secret art blending passive mastery and active burst."
+
+[sub_resource type="Resource" id="Resource_iadrp"]
+script = ExtResource("3_vv707")
+attack_speed = 0.06
+
+[sub_resource type="Resource" id="Resource_aa3e2"]
+script = ExtResource("2_l0fo2")
+skill_id = &"spear_advanced_2"
+display_name = "Nine-Flash Lance"
+skill_type = 3
+weapon_category = 2
+prerequisite_skill_id = &"spear_active_1"
+required_weapon_level = 30
+max_rank = 3
+spiritual_energy_cost = 48.0
+cooldown = 6.8
+damage_coefficient = 2.8
+passive_stats_per_rank = SubResource("Resource_iadrp")
+vfx_type = &"spear_advanced"
+description = "Advanced spear secret art blending passive mastery and active burst."
+
+[sub_resource type="Resource" id="Resource_74nbv"]
+script = ExtResource("3_vv707")
+physical_damage = 13.0
+attack_range = 14.0
+
+[sub_resource type="Resource" id="Resource_woqd1"]
+script = ExtResource("2_l0fo2")
+skill_id = &"spear_ultimate"
+display_name = "Spear Rain"
+skill_type = 4
+weapon_category = 2
+prerequisite_skill_id = &"spear_advanced_1"
+required_weapon_level = 35
+max_rank = 3
+spiritual_energy_cost = 70.0
+cooldown = 10.5
+damage_coefficient = 3.5
+passive_stats_per_rank = SubResource("Resource_74nbv")
+vfx_type = &"spear_ultimate"
+description = "Supreme ultimate technique of the Spear Dao."
+
+[resource]
+script = ExtResource("1_su2ft")
+weapon_category = 2
+tree_name = "Spear Cultivation Skill Tree (Thương Đạo)"
+skills = Array[ExtResource("2_l0fo2")]([SubResource("Resource_bqdh4"), SubResource("Resource_yxw5s"), SubResource("Resource_6a0hd"), SubResource("Resource_3nfxv"), SubResource("Resource_git06"), SubResource("Resource_vmpr8"), SubResource("Resource_2n8uu"), SubResource("Resource_0f8vn"), SubResource("Resource_kv26x"), SubResource("Resource_2l6l2"), SubResource("Resource_aa3e2"), SubResource("Resource_woqd1")])

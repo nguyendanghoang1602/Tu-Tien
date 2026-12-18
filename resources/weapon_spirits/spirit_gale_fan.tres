@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="WeaponSpiritData" format=3]
+
+[ext_resource type="Script" path="res://scripts/equipment/equipment_stats.gd" id="1_j4lpp"]
+[ext_resource type="Script" path="res://scripts/progression/weapon_spirit_data.gd" id="2_6g4dr"]
+
+[sub_resource type="Resource" id="Resource_q7ddw"]
+script = ExtResource("1_j4lpp")
+magical_damage = 16.0
+move_speed_bonus = 14.0
+cooldown_reduction = 0.06
+
+[resource]
+script = ExtResource("2_6g4dr")
+spirit_id = &"spirit_gale_fan"
+spirit_name = "Cửu Phong Phiến Linh"
+title = "Nine-Gale Fan Spirit"
+affinity_element = 4
+passive_bonus = SubResource("Resource_q7ddw")
+special_ability_name = "Tempest Whisper"
+awakening_aura_tint = Color(0.45, 0.96, 0.76, 1)
+greeting_dialogue = "Move like wind; strike before the leaves touch earth."
+awakened_dialogue = "The Nine Gales rise at your gentle wave!"

@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="CultivationSynergyData" format=3]
+
+[ext_resource type="Script" path="res://scripts/equipment/equipment_stats.gd" id="1_6hyhi"]
+[ext_resource type="Script" path="res://scripts/progression/cultivation_synergy_data.gd" id="2_ha14l"]
+
+[sub_resource type="Resource" id="Resource_oqysn"]
+script = ExtResource("1_6hyhi")
+magical_damage = 16.0
+elemental_damage = 0.18
+max_spiritual_energy = 50.0
+
+[resource]
+script = ExtResource("2_ha14l")
+synergy_id = &"synergy_elemental_cultivation"
+display_name = "Elemental Dao Mastery"
+required_cultivation_path = &"elemental_cultivation"
+required_weapon_category = 6
+required_artifact_category = 5
+bonus_stats = SubResource("Resource_oqysn")
+description = "Elemental Cultivation Path channels boundless qi through Staffs."

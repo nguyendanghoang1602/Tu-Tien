@@ -1,0 +1,199 @@
+[gd_resource type="Resource" script_class="WeaponSkillTree" format=3]
+
+[ext_resource type="Script" path="res://scripts/weapon_skills/weapon_skill_tree.gd" id="1_n1cmk"]
+[ext_resource type="Script" path="res://scripts/weapon_skills/weapon_skill_data.gd" id="2_4htao"]
+[ext_resource type="Script" path="res://scripts/equipment/equipment_stats.gd" id="3_kof7x"]
+
+[sub_resource type="Resource" id="Resource_tgdy8"]
+script = ExtResource("3_kof7x")
+magical_damage = 4.8
+
+[sub_resource type="Resource" id="Resource_8ud78"]
+script = ExtResource("2_4htao")
+skill_id = &"staff_basic_1"
+display_name = "Spirit Channeling"
+weapon_category = 6
+passive_stats_per_rank = SubResource("Resource_tgdy8")
+description = "Basic foundation upgrade strengthening core staff strikes."
+
+[sub_resource type="Resource" id="Resource_wxbb0"]
+script = ExtResource("3_kof7x")
+max_spiritual_energy = 24.0
+
+[sub_resource type="Resource" id="Resource_xecyc"]
+script = ExtResource("2_4htao")
+skill_id = &"staff_basic_2"
+display_name = "Deep Dantian"
+weapon_category = 6
+prerequisite_skill_id = &"staff_basic_1"
+required_weapon_level = 5
+passive_stats_per_rank = SubResource("Resource_wxbb0")
+description = "Basic foundation upgrade strengthening core staff strikes."
+
+[sub_resource type="Resource" id="Resource_dicvu"]
+script = ExtResource("3_kof7x")
+skill_effectiveness = 0.04
+
+[sub_resource type="Resource" id="Resource_gw5gh"]
+script = ExtResource("2_4htao")
+skill_id = &"staff_basic_3"
+display_name = "Arcane Focus"
+weapon_category = 6
+prerequisite_skill_id = &"staff_basic_2"
+required_weapon_level = 10
+passive_stats_per_rank = SubResource("Resource_dicvu")
+description = "Basic foundation upgrade strengthening core staff strikes."
+
+[sub_resource type="Resource" id="Resource_xfv73"]
+script = ExtResource("2_4htao")
+skill_id = &"staff_active_1"
+display_name = "Spiritual Beam"
+skill_type = 1
+weapon_category = 6
+spiritual_energy_cost = 34.0
+cooldown = 4.4
+damage_coefficient = 2.15
+vfx_type = &"spiritual_beam"
+description = "Active staff technique dealing 215% damage for 34 Qi."
+
+[sub_resource type="Resource" id="Resource_8tdie"]
+script = ExtResource("2_4htao")
+skill_id = &"staff_active_2"
+display_name = "Elemental Nova"
+skill_type = 1
+weapon_category = 6
+prerequisite_skill_id = &"staff_basic_1"
+required_weapon_level = 10
+spiritual_energy_cost = 42.0
+cooldown = 5.8
+damage_coefficient = 2.45
+vfx_type = &"elemental_nova"
+description = "Active staff technique dealing 245% damage for 42 Qi."
+
+[sub_resource type="Resource" id="Resource_neejq"]
+script = ExtResource("2_4htao")
+skill_id = &"staff_active_3"
+display_name = "Heavenly Barrier"
+skill_type = 1
+weapon_category = 6
+prerequisite_skill_id = &"staff_basic_1"
+required_weapon_level = 18
+spiritual_energy_cost = 36.0
+cooldown = 6.5
+damage_coefficient = 1.6
+vfx_type = &"heavenly_barrier"
+description = "Active staff technique dealing 160% damage for 36 Qi."
+
+[sub_resource type="Resource" id="Resource_tci5t"]
+script = ExtResource("3_kof7x")
+cooldown_reduction = 0.04
+
+[sub_resource type="Resource" id="Resource_bsjcq"]
+script = ExtResource("2_4htao")
+skill_id = &"staff_passive_1"
+display_name = "Dao Comprehension"
+skill_type = 2
+weapon_category = 6
+prerequisite_skill_id = &"staff_basic_1"
+required_weapon_level = 5
+passive_stats_per_rank = SubResource("Resource_tci5t")
+description = "Passive cultivation art granting permanent bonuses while wielding a staff."
+
+[sub_resource type="Resource" id="Resource_f40kh"]
+script = ExtResource("3_kof7x")
+elemental_damage = 0.06
+
+[sub_resource type="Resource" id="Resource_8opv1"]
+script = ExtResource("2_4htao")
+skill_id = &"staff_passive_2"
+display_name = "Elemental Mastery"
+skill_type = 2
+weapon_category = 6
+prerequisite_skill_id = &"staff_basic_1"
+required_weapon_level = 15
+passive_stats_per_rank = SubResource("Resource_f40kh")
+description = "Passive cultivation art granting permanent bonuses while wielding a staff."
+
+[sub_resource type="Resource" id="Resource_lgqfv"]
+script = ExtResource("3_kof7x")
+defense = 3.5
+elemental_resistance = 0.05
+
+[sub_resource type="Resource" id="Resource_scnsq"]
+script = ExtResource("2_4htao")
+skill_id = &"staff_passive_3"
+display_name = "Radiant Ward"
+skill_type = 2
+weapon_category = 6
+prerequisite_skill_id = &"staff_basic_1"
+required_weapon_level = 25
+passive_stats_per_rank = SubResource("Resource_lgqfv")
+description = "Passive cultivation art granting permanent bonuses while wielding a staff."
+
+[sub_resource type="Resource" id="Resource_0vh57"]
+script = ExtResource("3_kof7x")
+magical_damage = 8.5
+max_spiritual_energy = 25.0
+
+[sub_resource type="Resource" id="Resource_kyii8"]
+script = ExtResource("2_4htao")
+skill_id = &"staff_advanced_1"
+display_name = "Starlight Convergence"
+skill_type = 3
+weapon_category = 6
+prerequisite_skill_id = &"staff_active_1"
+required_weapon_level = 20
+max_rank = 3
+spiritual_energy_cost = 48.0
+cooldown = 6.6
+damage_coefficient = 2.75
+passive_stats_per_rank = SubResource("Resource_0vh57")
+vfx_type = &"staff_advanced"
+description = "Advanced staff secret art blending passive mastery and active burst."
+
+[sub_resource type="Resource" id="Resource_624un"]
+script = ExtResource("3_kof7x")
+skill_effectiveness = 0.08
+
+[sub_resource type="Resource" id="Resource_fid4w"]
+script = ExtResource("2_4htao")
+skill_id = &"staff_advanced_2"
+display_name = "Five-Element Resonance"
+skill_type = 3
+weapon_category = 6
+prerequisite_skill_id = &"staff_active_1"
+required_weapon_level = 30
+max_rank = 3
+spiritual_energy_cost = 50.0
+cooldown = 7.2
+damage_coefficient = 2.9
+passive_stats_per_rank = SubResource("Resource_624un")
+vfx_type = &"staff_advanced"
+description = "Advanced staff secret art blending passive mastery and active burst."
+
+[sub_resource type="Resource" id="Resource_jjh4l"]
+script = ExtResource("3_kof7x")
+magical_damage = 16.0
+skill_effectiveness = 0.14
+
+[sub_resource type="Resource" id="Resource_j0bco"]
+script = ExtResource("2_4htao")
+skill_id = &"staff_ultimate"
+display_name = "Astral Dao Cataclysm"
+skill_type = 4
+weapon_category = 6
+prerequisite_skill_id = &"staff_advanced_1"
+required_weapon_level = 35
+max_rank = 3
+spiritual_energy_cost = 75.0
+cooldown = 11.0
+damage_coefficient = 3.7
+passive_stats_per_rank = SubResource("Resource_jjh4l")
+vfx_type = &"staff_ultimate"
+description = "Supreme ultimate technique of the Staff Dao."
+
+[resource]
+script = ExtResource("1_n1cmk")
+weapon_category = 6
+tree_name = "Staff Cultivation Skill Tree (Trượng Đạo)"
+skills = Array[ExtResource("2_4htao")]([SubResource("Resource_8ud78"), SubResource("Resource_xecyc"), SubResource("Resource_gw5gh"), SubResource("Resource_xfv73"), SubResource("Resource_8tdie"), SubResource("Resource_neejq"), SubResource("Resource_bsjcq"), SubResource("Resource_8opv1"), SubResource("Resource_scnsq"), SubResource("Resource_kyii8"), SubResource("Resource_fid4w"), SubResource("Resource_j0bco")])

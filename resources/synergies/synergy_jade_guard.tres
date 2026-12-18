@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="CultivationSynergyData" format=3]
+
+[ext_resource type="Script" path="res://scripts/equipment/equipment_stats.gd" id="1_cb3po"]
+[ext_resource type="Script" path="res://scripts/progression/cultivation_synergy_data.gd" id="2_31o0h"]
+
+[sub_resource type="Resource" id="Resource_4hubs"]
+script = ExtResource("1_cb3po")
+hp_bonus = 100
+hp_regen = 3.0
+elemental_resistance = 0.06
+
+[resource]
+script = ExtResource("2_31o0h")
+synergy_id = &"synergy_jade_guard"
+display_name = "Jade Spiritual Sanctuary"
+required_cultivation_path = &""
+use_weapon_category = false
+use_artifact_category = true
+bonus_stats = SubResource("Resource_4hubs")
+description = "Jade Pendant harmonizes with your dantian to steadily mend wounds."

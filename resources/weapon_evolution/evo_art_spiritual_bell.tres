@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="EvolutionData" format=3]
+
+[ext_resource type="Script" path="res://scripts/progression/evolution_data.gd" id="1_ypx0a"]
+
+[resource]
+script = ExtResource("1_ypx0a")
+chain_id = &"evo_art_spiritual_bell"
+is_artifact_chain = true
+target_category_id = 6
+stage_names = PackedStringArray("Spirit Bell", "Earth Sovereign Bell", "Immortal Chaos Bell")
+stage_vn_names = PackedStringArray("Linh Chuông", "Địa Hoàng Pháp Chuông", "Tiên Hỗn Độn Chuông")
+stage_rarities = PackedInt32Array(1, 3, 5)
+stage_required_levels = PackedInt32Array(1, 15, 30)
+stage_required_refinements = PackedInt32Array(0, 3, 6)
+stage_required_realms = PackedInt32Array(1, 2, 3)
+stage_material_costs = PackedInt32Array(0, 200, 500)
+stage_required_quest_flags = PackedStringArray("", "", "")
+awakening_required_level = 30
+awakening_required_stage = 2
+awakening_required_refinement = 5
+awakening_required_realm = 3
+awakening_material_cost = 450
+awakening_skill_name = "Chaos Sovereign Toll"
+awakening_aura_color = Color(1, 0.85, 0.36, 1)

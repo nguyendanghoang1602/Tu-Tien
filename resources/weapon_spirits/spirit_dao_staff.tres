@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="WeaponSpiritData" format=3]
+
+[ext_resource type="Script" path="res://scripts/equipment/equipment_stats.gd" id="1_3gpml"]
+[ext_resource type="Script" path="res://scripts/progression/weapon_spirit_data.gd" id="2_m2evc"]
+
+[sub_resource type="Resource" id="Resource_5s7xd"]
+script = ExtResource("1_3gpml")
+magical_damage = 20.0
+max_spiritual_energy = 55.0
+skill_effectiveness = 0.14
+
+[resource]
+script = ExtResource("2_m2evc")
+spirit_id = &"spirit_dao_staff"
+spirit_name = "Thái Hư Trượng Linh"
+title = "Astral Dao Staff Spirit"
+affinity_element = 7
+passive_bonus = SubResource("Resource_5s7xd")
+special_ability_name = "Astral Qi Conduit"
+awakening_aura_tint = Color(0.86, 0.55, 1, 1)
+greeting_dialogue = "The cosmos flows through a clear spirit."
+awakened_dialogue = "Radiant dao law illuminates the mortal realm!"

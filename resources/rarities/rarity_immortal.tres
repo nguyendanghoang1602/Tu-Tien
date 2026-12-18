@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="RarityData" format=3]
+
+[ext_resource type="Script" path="res://scripts/progression/rarity_data.gd" id="1_osbqi"]
+
+[resource]
+script = ExtResource("1_osbqi")
+tier = 5
+display_name = "Immortal"
+vn_name = "Tiên Phẩm"
+name_prefix = "Immortal"
+color = Color(1, 0.46, 0.34, 1)
+frame_color = Color(0.95, 0.72, 0.32, 1)
+stat_multiplier = 2.75
+max_level = 80
+max_refinement = 15
+refinement_base_success_rate = 0.62
+spirit_eligible = true
+aura_intensity = 1.0

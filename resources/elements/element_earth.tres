@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ElementData" format=3]
+
+[ext_resource type="Script" path="res://scripts/elements/element_data.gd" id="1_x2aar"]
+
+[resource]
+script = ExtResource("1_x2aar")
+element_type = 5
+display_name = "Earth"
+vn_name = "Thổ"
+color = Color(0.86, 0.68, 0.36, 1)
+status_effect = 5
+bonus_damage_ratio = 0.16
+status_duration = 3.0
+strong_against = 3
+weak_against = 4
+description = "Mountain-heavy strikes that shatter posture and fortify defense."

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="RarityData" format=3]
+
+[ext_resource type="Script" path="res://scripts/progression/rarity_data.gd" id="1_wg1ql"]
+
+[resource]
+script = ExtResource("1_wg1ql")
+tier = 1
+display_name = "Spirit"
+vn_name = "Linh Phẩm"
+name_prefix = "Spirit"
+color = Color(0.38, 0.86, 0.62, 1)
+frame_color = Color(0.24, 0.68, 0.46, 1)
+stat_multiplier = 1.22
+max_level = 30
+max_refinement = 7
+refinement_base_success_rate = 0.86
+aura_intensity = 0.2

@@ -1,0 +1,45 @@
+[gd_resource type="Resource" script_class="ArtifactData" format=3]
+
+[ext_resource type="Script" path="res://scripts/equipment/equipment_stats.gd" id="1_8pcex"]
+[ext_resource type="Texture2D" path="res://assets/artifacts/mystical_mirror_icon.png" id="2_18ijd"]
+[ext_resource type="Script" path="res://scripts/artifacts/artifact_data.gd" id="3_lv8qo"]
+[ext_resource type="Texture2D" path="res://assets/artifacts/mystical_mirror_sheet.png" id="4_6ak8u"]
+
+[sub_resource type="Resource" id="Resource_7tw72"]
+script = ExtResource("1_8pcex")
+magical_damage = 2.0
+defense = 1.2
+elemental_resistance = 0.005
+
+[sub_resource type="Resource" id="Resource_1cuu4"]
+script = ExtResource("1_8pcex")
+magical_damage = 16.0
+defense = 12.0
+elemental_resistance = 0.14
+skill_effectiveness = 0.1
+
+[resource]
+script = ExtResource("3_lv8qo")
+artifact_id = &"artifact_mystical_mirror"
+display_name = "Heavenly Spirit Mirror"
+vn_name = "Thiên Linh Bảo Kính"
+category = 1
+active_behavior = 1
+base_rarity = 2
+element = 7
+passive_stats = SubResource("Resource_1cuu4")
+growth_per_level = SubResource("Resource_7tw72")
+active_name = "Mirror Radiance Reflect"
+active_energy_cost = 40.0
+active_cooldown = 6.5
+active_duration = 3.0
+active_power = 48.0
+active_radius = 140.0
+damage_reduction_ratio = 0.25
+icon_texture = ExtResource("2_18ijd")
+spritesheet_texture = ExtResource("4_6ak8u")
+aura_color = Color(0.55, 0.88, 1, 1)
+orbit_radius = 32.0
+orbit_speed = 2.1
+passive_description = "Enhances magical power, reflection wards, and elemental resistance."
+active_description = "Activates a reflective barrier (25% DR) and fires a piercing beam of spiritual light."

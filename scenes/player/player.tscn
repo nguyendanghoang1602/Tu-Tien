@@ -3,6 +3,21 @@
 [ext_resource type="Script" path="res://scripts/player/player.gd" id="1_dovo2"]
 [ext_resource type="SpriteFrames" path="res://resources/player/player_animations.tres" id="2_gmlin"]
 [ext_resource type="PackedScene" path="res://scenes/effects/sword_slash_effect.tscn" id="2_lvxji"]
+[ext_resource type="PackedScene" path="res://scenes/effects/space_rift.tscn" id="3_je7p5"]
+[ext_resource type="PackedScene" path="res://scenes/effects/spatial_dissolve.tscn" id="4_fm80t"]
+[ext_resource type="PackedScene" path="res://scenes/effects/spatial_reappear.tscn" id="5_gx1jg"]
+[ext_resource type="PackedScene" path="res://scenes/effects/hit_impact_effect.tscn" id="6_gx1jg"]
+[ext_resource type="PackedScene" path="res://scenes/effects/heal_effect.tscn" id="7_fcs02"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/spatial_gather.wav" id="7_ugbui"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/space_tear.wav" id="8_fcs02"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/teleport_vanish.wav" id="9_myrg7"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/teleport_reappear.wav" id="10_kvlxm"]
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/rift_collapse.wav" id="11_uf5tr"]
+[ext_resource type="Script" path="res://scripts/spiritual_energy/spiritual_energy_system.gd" id="12_se"]
+[ext_resource type="Script" path="res://scripts/equipment/equipment_manager.gd" id="13_em"]
+[ext_resource type="Script" path="res://scripts/weapons/weapon_controller.gd" id="14_wc"]
+[ext_resource type="Script" path="res://scripts/artifacts/artifact_controller.gd" id="15_ac"]
+[ext_resource type="Script" path="res://scripts/combat/combination_controller.gd" id="16_cc"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_lvxji"]
 size = Vector2(14, 10)
@@ -16,6 +31,11 @@ collision_layer = 2
 motion_mode = 1
 script = ExtResource("1_dovo2")
 sword_slash_scene = ExtResource("2_lvxji")
+space_rift_scene = ExtResource("3_je7p5")
+spatial_dissolve_scene = ExtResource("4_fm80t")
+spatial_reappear_scene = ExtResource("5_gx1jg")
+hit_impact_scene = ExtResource("6_gx1jg")
+heal_effect_scene = ExtResource("7_fcs02")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2000820010]
 texture_filter = 1
@@ -47,3 +67,40 @@ monitorable = false
 [node name="CollisionShape2D" type="CollisionShape2D" parent="AttackArea" unique_id=963829120]
 shape = SubResource("RectangleShape2D_p47bc")
 disabled = true
+
+[node name="SpatialSfx" type="Node" parent="." unique_id=689732314]
+
+[node name="SfxGather" type="AudioStreamPlayer" parent="SpatialSfx" unique_id=624472841]
+stream = ExtResource("7_ugbui")
+volume_db = -8.0
+
+[node name="SfxTear" type="AudioStreamPlayer" parent="SpatialSfx" unique_id=1263001549]
+stream = ExtResource("8_fcs02")
+volume_db = -6.0
+
+[node name="SfxVanish" type="AudioStreamPlayer" parent="SpatialSfx" unique_id=1576288390]
+stream = ExtResource("9_myrg7")
+volume_db = -8.0
+
+[node name="SfxReappear" type="AudioStreamPlayer" parent="SpatialSfx" unique_id=1170079163]
+stream = ExtResource("10_kvlxm")
+volume_db = -6.0
+
+[node name="SfxCollapse" type="AudioStreamPlayer" parent="SpatialSfx" unique_id=934396399]
+stream = ExtResource("11_uf5tr")
+volume_db = -10.0
+
+[node name="SpiritualEnergy" type="Node" parent="."]
+script = ExtResource("12_se")
+
+[node name="EquipmentManager" type="Node" parent="."]
+script = ExtResource("13_em")
+
+[node name="WeaponController" type="Node" parent="."]
+script = ExtResource("14_wc")
+
+[node name="ArtifactController" type="Node2D" parent="."]
+script = ExtResource("15_ac")
+
+[node name="CombinationController" type="Node" parent="."]
+script = ExtResource("16_cc")

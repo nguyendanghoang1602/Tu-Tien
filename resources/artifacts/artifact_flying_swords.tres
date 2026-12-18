@@ -1,0 +1,41 @@
+[gd_resource type="Resource" script_class="ArtifactData" format=3]
+
+[ext_resource type="Script" path="res://scripts/equipment/equipment_stats.gd" id="1_st7p7"]
+[ext_resource type="Texture2D" path="res://assets/artifacts/flying_swords_icon.png" id="2_lj537"]
+[ext_resource type="Script" path="res://scripts/artifacts/artifact_data.gd" id="3_35s5r"]
+[ext_resource type="Texture2D" path="res://assets/artifacts/flying_swords_sheet.png" id="4_c70js"]
+
+[sub_resource type="Resource" id="Resource_tyha6"]
+script = ExtResource("1_st7p7")
+physical_damage = 2.2
+crit_chance = 0.004
+
+[sub_resource type="Resource" id="Resource_48qft"]
+script = ExtResource("1_st7p7")
+physical_damage = 18.0
+attack_speed = 0.1
+crit_chance = 0.08
+attack_range = 10.0
+
+[resource]
+script = ExtResource("3_35s5r")
+artifact_id = &"artifact_flying_swords"
+display_name = "Nine-Cloud Flying Swords"
+vn_name = "Cửu Vân Phi Kiếm"
+category = 2
+active_behavior = 2
+base_rarity = 2
+passive_stats = SubResource("Resource_48qft")
+growth_per_level = SubResource("Resource_tyha6")
+active_name = "Autonomous Sword Volley"
+active_cooldown = 5.0
+active_duration = 3.2
+active_power = 32.0
+active_radius = 180.0
+icon_texture = ExtResource("2_lj537")
+spritesheet_texture = ExtResource("4_c70js")
+aura_color = Color(0.45, 0.88, 1, 1)
+orbit_radius = 36.0
+orbit_speed = 2.8
+passive_description = "Floating qi blades increase attack power, attack speed, and critical strike rate."
+active_description = "Launches three autonomous homing flying swords that track nearby enemies."

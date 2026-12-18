@@ -1,0 +1,36 @@
+[gd_resource type="Resource" script_class="ArtifactData" format=3]
+
+[ext_resource type="Script" path="res://scripts/equipment/equipment_stats.gd" id="1_ix8ox"]
+[ext_resource type="Texture2D" path="res://assets/artifacts/jade_pendant_icon.png" id="2_0aqqw"]
+[ext_resource type="Script" path="res://scripts/artifacts/artifact_data.gd" id="3_7hqo4"]
+[ext_resource type="Texture2D" path="res://assets/artifacts/jade_pendant_sheet.png" id="4_75c1a"]
+
+[sub_resource type="Resource" id="Resource_e0gao"]
+script = ExtResource("1_ix8ox")
+defense = 1.6
+hp_bonus = 15
+hp_regen = 0.4
+
+[sub_resource type="Resource" id="Resource_fp2w0"]
+script = ExtResource("1_ix8ox")
+defense = 18.0
+hp_bonus = 150
+hp_regen = 4.0
+elemental_resistance = 0.08
+
+[resource]
+script = ExtResource("3_7hqo4")
+vn_name = "Thanh Ngọc Bội"
+passive_stats = SubResource("Resource_fp2w0")
+growth_per_level = SubResource("Resource_e0gao")
+active_cooldown = 7.0
+active_duration = 4.5
+active_power = 25.0
+active_radius = 52.0
+damage_reduction_ratio = 0.4
+icon_texture = ExtResource("2_0aqqw")
+spritesheet_texture = ExtResource("4_75c1a")
+aura_color = Color(0.35, 0.9, 0.68, 1)
+orbit_speed = 1.8
+passive_description = "Passively boosts Max HP, Defense, HP Regeneration, and Elemental Resistance."
+active_description = "Erects a luminous Jade Barrier for 4.5s reducing incoming damage by 40% and restoring 45 HP."

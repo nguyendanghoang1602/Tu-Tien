@@ -1,0 +1,199 @@
+[gd_resource type="Resource" script_class="WeaponSkillTree" format=3]
+
+[ext_resource type="Script" path="res://scripts/weapon_skills/weapon_skill_tree.gd" id="1_uaviq"]
+[ext_resource type="Script" path="res://scripts/weapon_skills/weapon_skill_data.gd" id="2_gqmxo"]
+[ext_resource type="Script" path="res://scripts/equipment/equipment_stats.gd" id="3_ijepr"]
+
+[sub_resource type="Resource" id="Resource_lpioa"]
+script = ExtResource("3_ijepr")
+physical_damage = 5.5
+
+[sub_resource type="Resource" id="Resource_4c4s4"]
+script = ExtResource("2_gqmxo")
+skill_id = &"saber_basic_1"
+display_name = "Heavy Cleave"
+weapon_category = 1
+passive_stats_per_rank = SubResource("Resource_lpioa")
+description = "Basic foundation upgrade strengthening core saber strikes."
+
+[sub_resource type="Resource" id="Resource_ql30m"]
+script = ExtResource("3_ijepr")
+defense = 3.0
+
+[sub_resource type="Resource" id="Resource_alofw"]
+script = ExtResource("2_gqmxo")
+skill_id = &"saber_basic_2"
+display_name = "Iron Grip"
+weapon_category = 1
+prerequisite_skill_id = &"saber_basic_1"
+required_weapon_level = 5
+passive_stats_per_rank = SubResource("Resource_ql30m")
+description = "Basic foundation upgrade strengthening core saber strikes."
+
+[sub_resource type="Resource" id="Resource_ocjxn"]
+script = ExtResource("3_ijepr")
+elemental_damage = 0.04
+
+[sub_resource type="Resource" id="Resource_uha20"]
+script = ExtResource("2_gqmxo")
+skill_id = &"saber_basic_3"
+display_name = "Blazing Edge"
+weapon_category = 1
+prerequisite_skill_id = &"saber_basic_2"
+required_weapon_level = 10
+passive_stats_per_rank = SubResource("Resource_ocjxn")
+description = "Basic foundation upgrade strengthening core saber strikes."
+
+[sub_resource type="Resource" id="Resource_qyssw"]
+script = ExtResource("2_gqmxo")
+skill_id = &"saber_active_1"
+display_name = "Crescent Slash"
+skill_type = 1
+weapon_category = 1
+spiritual_energy_cost = 30.0
+cooldown = 4.2
+damage_coefficient = 2.15
+vfx_type = &"crescent_slash"
+description = "Active saber technique dealing 215% damage for 30 Qi."
+
+[sub_resource type="Resource" id="Resource_kbdfg"]
+script = ExtResource("2_gqmxo")
+skill_id = &"saber_active_2"
+display_name = "Earth Cleaver"
+skill_type = 1
+weapon_category = 1
+prerequisite_skill_id = &"saber_basic_1"
+required_weapon_level = 10
+spiritual_energy_cost = 42.0
+cooldown = 6.0
+damage_coefficient = 2.55
+vfx_type = &"earth_cleaver"
+description = "Active saber technique dealing 255% damage for 42 Qi."
+
+[sub_resource type="Resource" id="Resource_pn1ol"]
+script = ExtResource("2_gqmxo")
+skill_id = &"saber_active_3"
+display_name = "Crimson Rend"
+skill_type = 1
+weapon_category = 1
+prerequisite_skill_id = &"saber_basic_1"
+required_weapon_level = 18
+spiritual_energy_cost = 34.0
+cooldown = 4.8
+damage_coefficient = 2.25
+vfx_type = &"crescent_slash"
+description = "Active saber technique dealing 225% damage for 34 Qi."
+
+[sub_resource type="Resource" id="Resource_t1mkd"]
+script = ExtResource("3_ijepr")
+crit_damage = 0.12
+
+[sub_resource type="Resource" id="Resource_ui21b"]
+script = ExtResource("2_gqmxo")
+skill_id = &"saber_passive_1"
+display_name = "Overwhelming Might"
+skill_type = 2
+weapon_category = 1
+prerequisite_skill_id = &"saber_basic_1"
+required_weapon_level = 5
+passive_stats_per_rank = SubResource("Resource_t1mkd")
+description = "Passive cultivation art granting permanent bonuses while wielding a saber."
+
+[sub_resource type="Resource" id="Resource_xgyep"]
+script = ExtResource("3_ijepr")
+defense = 4.0
+hp_bonus = 45
+
+[sub_resource type="Resource" id="Resource_o2vdt"]
+script = ExtResource("2_gqmxo")
+skill_id = &"saber_passive_2"
+display_name = "Unshakeable Stance"
+skill_type = 2
+weapon_category = 1
+prerequisite_skill_id = &"saber_basic_1"
+required_weapon_level = 15
+passive_stats_per_rank = SubResource("Resource_xgyep")
+description = "Passive cultivation art granting permanent bonuses while wielding a saber."
+
+[sub_resource type="Resource" id="Resource_ud1id"]
+script = ExtResource("3_ijepr")
+elemental_damage = 0.05
+
+[sub_resource type="Resource" id="Resource_ffjk2"]
+script = ExtResource("2_gqmxo")
+skill_id = &"saber_passive_3"
+display_name = "Dragon Flame Blood"
+skill_type = 2
+weapon_category = 1
+prerequisite_skill_id = &"saber_basic_1"
+required_weapon_level = 25
+passive_stats_per_rank = SubResource("Resource_ud1id")
+description = "Passive cultivation art granting permanent bonuses while wielding a saber."
+
+[sub_resource type="Resource" id="Resource_ep7gg"]
+script = ExtResource("3_ijepr")
+physical_damage = 8.0
+
+[sub_resource type="Resource" id="Resource_csxf5"]
+script = ExtResource("2_gqmxo")
+skill_id = &"saber_advanced_1"
+display_name = "Splitting Mountain Arc"
+skill_type = 3
+weapon_category = 1
+prerequisite_skill_id = &"saber_active_1"
+required_weapon_level = 20
+max_rank = 3
+spiritual_energy_cost = 46.0
+cooldown = 6.8
+damage_coefficient = 2.75
+passive_stats_per_rank = SubResource("Resource_ep7gg")
+vfx_type = &"saber_advanced"
+description = "Advanced saber secret art blending passive mastery and active burst."
+
+[sub_resource type="Resource" id="Resource_y8epo"]
+script = ExtResource("3_ijepr")
+crit_chance = 0.04
+crit_damage = 0.12
+
+[sub_resource type="Resource" id="Resource_x2bc4"]
+script = ExtResource("2_gqmxo")
+skill_id = &"saber_advanced_2"
+display_name = "Tyrant Saber Momentum"
+skill_type = 3
+weapon_category = 1
+prerequisite_skill_id = &"saber_active_1"
+required_weapon_level = 30
+max_rank = 3
+spiritual_energy_cost = 48.0
+cooldown = 7.0
+damage_coefficient = 2.85
+passive_stats_per_rank = SubResource("Resource_y8epo")
+vfx_type = &"saber_advanced"
+description = "Advanced saber secret art blending passive mastery and active burst."
+
+[sub_resource type="Resource" id="Resource_1t5pl"]
+script = ExtResource("3_ijepr")
+physical_damage = 15.0
+crit_damage = 0.22
+
+[sub_resource type="Resource" id="Resource_rq6yy"]
+script = ExtResource("2_gqmxo")
+skill_id = &"saber_ultimate"
+display_name = "Golden Saber Storm"
+skill_type = 4
+weapon_category = 1
+prerequisite_skill_id = &"saber_advanced_1"
+required_weapon_level = 35
+max_rank = 3
+spiritual_energy_cost = 72.0
+cooldown = 11.0
+damage_coefficient = 3.65
+passive_stats_per_rank = SubResource("Resource_1t5pl")
+vfx_type = &"saber_ultimate"
+description = "Supreme ultimate technique of the Saber Dao."
+
+[resource]
+script = ExtResource("1_uaviq")
+weapon_category = 1
+tree_name = "Saber Cultivation Skill Tree (Đao Đạo)"
+skills = Array[ExtResource("2_gqmxo")]([SubResource("Resource_4c4s4"), SubResource("Resource_alofw"), SubResource("Resource_uha20"), SubResource("Resource_qyssw"), SubResource("Resource_kbdfg"), SubResource("Resource_pn1ol"), SubResource("Resource_ui21b"), SubResource("Resource_o2vdt"), SubResource("Resource_ffjk2"), SubResource("Resource_csxf5"), SubResource("Resource_x2bc4"), SubResource("Resource_rq6yy")])

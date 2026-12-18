@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="CultivationSynergyData" format=3]
+
+[ext_resource type="Script" path="res://scripts/equipment/equipment_stats.gd" id="1_rdan1"]
+[ext_resource type="Script" path="res://scripts/progression/cultivation_synergy_data.gd" id="2_47xi6"]
+
+[sub_resource type="Resource" id="Resource_dks2g"]
+script = ExtResource("1_rdan1")
+physical_damage = 12.0
+defense = 15.0
+hp_bonus = 150
+
+[resource]
+script = ExtResource("2_47xi6")
+synergy_id = &"synergy_body_cultivation"
+display_name = "Body Tempering Might"
+required_cultivation_path = &"body_cultivation"
+required_weapon_category = 4
+bonus_stats = SubResource("Resource_dks2g")
+description = "Body Cultivation Path reinforces Fist gauntlets with towering vitality and defense."

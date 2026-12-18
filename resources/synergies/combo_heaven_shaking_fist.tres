@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="CombinationData" format=3]
+
+[ext_resource type="Script" path="res://scripts/progression/combination_data.gd" id="1_xy8v8"]
+
+[resource]
+script = ExtResource("1_xy8v8")
+combo_id = &"combo_heaven_shaking_fist"
+display_name = "Heaven-Shaking Fist"
+vn_name = "Chấn Thiên Quyền Ấn"
+required_weapon_category = 4
+required_artifact_category = 6
+spiritual_energy_cost = 62.0
+cooldown = 9.5
+damage_coefficient = 3.0
+radius = 144.0
+projectile_count = 6
+projectile_index = 7
+formation_vfx_index = 1
+tint_color = Color(1, 0.84, 0.34, 1)
+description = "Fist + Spiritual Bell: Releases a resonant golden martial shockwave that shakes the earth."

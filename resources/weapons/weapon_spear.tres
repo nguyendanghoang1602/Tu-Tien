@@ -1,0 +1,52 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3]
+
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/sfx_spear.wav" id="1_bh4kp"]
+[ext_resource type="Script" path="res://scripts/equipment/equipment_stats.gd" id="2_nf0vb"]
+[ext_resource type="Texture2D" path="res://assets/weapons/icons/spear_icon.png" id="3_ra3b4"]
+[ext_resource type="Script" path="res://scripts/weapons/weapon_data.gd" id="4_5r1t3"]
+[ext_resource type="Texture2D" path="res://assets/weapons/sheets/spear_sheet.png" id="5_jnms8"]
+
+[sub_resource type="Resource" id="Resource_edp8w"]
+script = ExtResource("2_nf0vb")
+physical_damage = 31.0
+magical_damage = 12.0
+attack_speed = 0.05
+crit_chance = 0.14
+attack_range = 22.0
+elemental_damage = 0.1
+
+[sub_resource type="Resource" id="Resource_e3e73"]
+script = ExtResource("2_nf0vb")
+physical_damage = 3.8
+crit_chance = 0.004
+attack_range = 0.6
+
+[resource]
+script = ExtResource("4_5r1t3")
+weapon_id = &"spear_dragon"
+display_name = "Thunder Dragon Spear"
+vn_name = "Lôi Long Thương"
+category = 2
+attack_pattern = 2
+base_rarity = 1
+element = 3
+base_cooldown = 0.48
+active_duration = 0.18
+reach = 66.0
+hitbox_width = 20.0
+hitbox_depth = 58.0
+knockback_force = 85.0
+projectile_index = 2
+projectile_speed = 410.0
+projectile_range = 280.0
+base_stats = SubResource("Resource_edp8w")
+growth_per_level = SubResource("Resource_e3e73")
+special_ability_names = PackedStringArray("Dragon Thrust", "Piercing Dragon", "Spear Rain")
+active_skill_energy_cost = 32.0
+active_skill_cooldown = 4.2
+active_skill_damage_mult = 2.05
+icon_texture = ExtResource("3_ra3b4")
+spritesheet_texture = ExtResource("5_jnms8")
+attack_sfx = ExtResource("1_bh4kp")
+vfx_tint = Color(0.68, 0.72, 1, 1)
+description = "Long-shafted spear specializing in piercing linear thrusts that impale enemies across superior reach."

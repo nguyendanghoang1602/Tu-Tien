@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="RarityData" format=3]
+
+[ext_resource type="Script" path="res://scripts/progression/rarity_data.gd" id="1_23f45"]
+
+[resource]
+script = ExtResource("1_23f45")
+tier = 2
+display_name = "Mystic"
+vn_name = "Huyền Phẩm"
+name_prefix = "Mystic"
+color = Color(0.36, 0.76, 1, 1)
+frame_color = Color(0.22, 0.56, 0.88, 1)
+stat_multiplier = 1.48
+max_level = 40
+max_refinement = 9
+refinement_base_success_rate = 0.8
+spirit_eligible = true
+aura_intensity = 0.4

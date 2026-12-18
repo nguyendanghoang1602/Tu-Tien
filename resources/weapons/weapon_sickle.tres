@@ -1,0 +1,52 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3]
+
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/sfx_sickle.wav" id="1_tr8ru"]
+[ext_resource type="Script" path="res://scripts/equipment/equipment_stats.gd" id="2_b1eye"]
+[ext_resource type="Texture2D" path="res://assets/weapons/icons/sickle_icon.png" id="3_yq6gu"]
+[ext_resource type="Script" path="res://scripts/weapons/weapon_data.gd" id="4_38320"]
+[ext_resource type="Texture2D" path="res://assets/weapons/sheets/sickle_sheet.png" id="5_gu788"]
+
+[sub_resource type="Resource" id="Resource_k4w3b"]
+script = ExtResource("2_b1eye")
+physical_damage = 28.0
+magical_damage = 20.0
+attack_speed = 0.12
+crit_chance = 0.18
+crit_damage = 0.25
+move_speed_bonus = 10.0
+
+[sub_resource type="Resource" id="Resource_ikwf5"]
+script = ExtResource("2_b1eye")
+physical_damage = 3.4
+magical_damage = 2.4
+crit_chance = 0.005
+
+[resource]
+script = ExtResource("4_38320")
+weapon_id = &"sickle_soul"
+display_name = "Nether Crescent Sickle"
+vn_name = "U Minh Liềm"
+category = 7
+attack_pattern = 7
+base_rarity = 2
+element = 8
+base_cooldown = 0.46
+active_delay = 0.06
+active_duration = 0.18
+reach = 42.0
+hitbox_width = 40.0
+hitbox_depth = 32.0
+locks_movement = false
+projectile_index = 5
+projectile_speed = 340.0
+projectile_range = 230.0
+base_stats = SubResource("Resource_k4w3b")
+growth_per_level = SubResource("Resource_ikwf5")
+special_ability_names = PackedStringArray("Soul Crescent", "Reaping Storm", "Phantom Sickle")
+active_skill_energy_cost = 32.0
+active_skill_damage_mult = 1.95
+icon_texture = ExtResource("3_yq6gu")
+spritesheet_texture = ExtResource("5_gu788")
+attack_sfx = ExtResource("1_tr8ru")
+vfx_tint = Color(0.55, 0.95, 0.85, 1)
+description = "Curved reaping sickle blending slashing arcs with spinning boomerang throws that strike on return."

@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="CombinationData" format=3]
+
+[ext_resource type="Script" path="res://scripts/progression/combination_data.gd" id="1_ktlnx"]
+
+[resource]
+script = ExtResource("1_ktlnx")
+combo_id = &"combo_elemental_catastrophe"
+display_name = "Elemental Catastrophe"
+vn_name = "Ngũ Hành Thiên Kiếp"
+required_weapon_category = 6
+required_artifact_category = 5
+spiritual_energy_cost = 72.0
+cooldown = 12.0
+damage_coefficient = 3.1
+radius = 148.0
+projectile_count = 10
+projectile_index = 4
+formation_vfx_index = 0
+tint_color = Color(1, 0.56, 0.3, 1)
+description = "Staff + Talismans: Unleashes a devastating five-element celestial detonation across the formation."

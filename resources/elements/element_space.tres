@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="ElementData" format=3]
+
+[ext_resource type="Script" path="res://scripts/elements/element_data.gd" id="1_b77gc"]
+
+[resource]
+script = ExtResource("1_b77gc")
+element_type = 10
+display_name = "Space"
+vn_name = "Không Gian"
+color = Color(0.68, 0.45, 1, 1)
+status_effect = 10
+bonus_damage_ratio = 0.16
+status_duration = 3.0
+description = "Supreme dimensional law tearing through defenses and distance."

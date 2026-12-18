@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="CombinationData" format=3]
+
+[ext_resource type="Script" path="res://scripts/progression/combination_data.gd" id="1_rahow"]
+
+[resource]
+script = ExtResource("1_rahow")
+combo_id = &"combo_infinite_wind_domain"
+display_name = "Infinite Wind Domain"
+vn_name = "Vô Cực Phong Vực"
+required_weapon_category = 5
+required_artifact_category = 3
+spiritual_energy_cost = 68.0
+cooldown = 11.0
+damage_coefficient = 2.7
+radius = 152.0
+projectile_count = 6
+projectile_index = 3
+formation_vfx_index = 2
+tint_color = Color(0.45, 0.96, 0.78, 1)
+description = "Folding Fan + Magical Pagoda: Traps foes inside a suppressed emerald tempest of cutting wind blades."

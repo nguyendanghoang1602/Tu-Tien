@@ -1,0 +1,51 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3]
+
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/sfx_fan.wav" id="1_rmf1s"]
+[ext_resource type="Script" path="res://scripts/equipment/equipment_stats.gd" id="2_fooyj"]
+[ext_resource type="Texture2D" path="res://assets/weapons/icons/fan_icon.png" id="3_epa38"]
+[ext_resource type="Script" path="res://scripts/weapons/weapon_data.gd" id="4_ns0lc"]
+[ext_resource type="Texture2D" path="res://assets/weapons/sheets/fan_sheet.png" id="5_ak1fj"]
+
+[sub_resource type="Resource" id="Resource_5vx6k"]
+script = ExtResource("2_fooyj")
+physical_damage = 14.0
+magical_damage = 28.0
+attack_speed = 0.15
+move_speed_bonus = 18.0
+elemental_damage = 0.16
+cooldown_reduction = 0.05
+
+[sub_resource type="Resource" id="Resource_4epjc"]
+script = ExtResource("2_fooyj")
+magical_damage = 3.6
+move_speed_bonus = 0.5
+elemental_damage = 0.008
+
+[resource]
+script = ExtResource("4_ns0lc")
+weapon_id = &"fan_folding"
+display_name = "Azure Gale Folding Fan"
+vn_name = "Thanh Phong Phiến"
+category = 5
+attack_pattern = 5
+base_rarity = 1
+element = 4
+base_cooldown = 0.4
+active_delay = 0.05
+active_duration = 0.16
+reach = 42.0
+hitbox_width = 36.0
+hitbox_depth = 30.0
+knockback_force = 80.0
+locks_movement = false
+projectile_index = 3
+projectile_speed = 360.0
+projectile_range = 300.0
+base_stats = SubResource("Resource_5vx6k")
+growth_per_level = SubResource("Resource_4epjc")
+special_ability_names = PackedStringArray("Wind Blade", "Thousand Leaf Storm", "Heavenly Tornado")
+icon_texture = ExtResource("3_epa38")
+spritesheet_texture = ExtResource("5_ak1fj")
+attack_sfx = ExtResource("1_rmf1s")
+vfx_tint = Color(0.45, 0.96, 0.78, 1)
+description = "Graceful folding fan firing mobile wind blades while moving and conjuring sweeping tornadoes."

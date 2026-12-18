@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="WeaponSpiritData" format=3]
+
+[ext_resource type="Script" path="res://scripts/equipment/equipment_stats.gd" id="1_t8js8"]
+[ext_resource type="Script" path="res://scripts/progression/weapon_spirit_data.gd" id="2_w171k"]
+
+[sub_resource type="Resource" id="Resource_xrw1y"]
+script = ExtResource("1_t8js8")
+physical_damage = 13.0
+magical_damage = 13.0
+crit_chance = 0.08
+
+[resource]
+script = ExtResource("2_w171k")
+spirit_id = &"spirit_nether_sickle"
+spirit_name = "U Minh Liềm Linh"
+title = "Nether Crescent Spirit"
+affinity_element = 8
+passive_bonus = SubResource("Resource_xrw1y")
+special_ability_name = "Soul Reap Echo"
+awakening_aura_tint = Color(0.55, 0.95, 0.85, 1)
+greeting_dialogue = "Shadows return to the blade as naturally as dusk."
+awakened_dialogue = "The Nether Crescent harvests fate itself!"

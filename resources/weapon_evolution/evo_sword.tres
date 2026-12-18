@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="EvolutionData" format=3]
+
+[ext_resource type="Script" path="res://scripts/progression/evolution_data.gd" id="1_3tt80"]
+
+[resource]
+script = ExtResource("1_3tt80")
+stage_names = PackedStringArray("Ordinary Sword", "Spirit Sword", "Mystic Sword", "Heavenly Sword", "Immortal Sword")
+stage_vn_names = PackedStringArray("Kiếm Thường", "Linh Kiếm", "Huyền Kiếm", "Thiên Kiếm", "Tiên Kiếm")
+stage_rarities = PackedInt32Array(0, 1, 2, 4, 5)
+stage_required_levels = PackedInt32Array(1, 10, 20, 30, 40)
+stage_required_refinements = PackedInt32Array(0, 2, 4, 6, 8)
+stage_required_realms = PackedInt32Array(1, 1, 2, 3, 4)
+stage_material_costs = PackedInt32Array(0, 120, 260, 480, 800)
+stage_required_quest_flags = PackedStringArray("", "", "", "", "")
+awakening_required_refinement = 6
+awakening_required_realm = 3
+awakening_skill_name = "Immortal Sword Domain"
+awakening_aura_color = Color(0.45, 0.9, 1, 1)

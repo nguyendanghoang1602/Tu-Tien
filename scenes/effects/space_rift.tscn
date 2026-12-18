@@ -1,0 +1,79 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/combat/space_rift.gd" id="1_6dm22"]
+[ext_resource type="Texture2D" path="res://assets/effects/combat/space_rift_sheet.png" id="2_m7i04"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2jh6g"]
+atlas = ExtResource("2_m7i04")
+region = Rect2(0, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gbbdp"]
+atlas = ExtResource("2_m7i04")
+region = Rect2(128, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jgxmg"]
+atlas = ExtResource("2_m7i04")
+region = Rect2(256, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tx2bp"]
+atlas = ExtResource("2_m7i04")
+region = Rect2(384, 0, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_82pmf"]
+atlas = ExtResource("2_m7i04")
+region = Rect2(0, 128, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_t2w2j"]
+atlas = ExtResource("2_m7i04")
+region = Rect2(128, 128, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_32qnx"]
+atlas = ExtResource("2_m7i04")
+region = Rect2(256, 128, 128, 128)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5tsyr"]
+atlas = ExtResource("2_m7i04")
+region = Rect2(384, 128, 128, 128)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ndelh"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2jh6g")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gbbdp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jgxmg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tx2bp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_82pmf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_t2w2j")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_32qnx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5tsyr")
+}],
+"loop": 0,
+"name": &"rift",
+"speed": 18.0
+}]
+
+[node name="SpaceRift" type="Node2D" unique_id=2130580240]
+z_index = 2
+texture_filter = 1
+script = ExtResource("1_6dm22")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=354641456]
+texture_filter = 1
+sprite_frames = SubResource("SpriteFrames_ndelh")
+animation = &"rift"
+offset = Vector2(0, -22)

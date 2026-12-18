@@ -1,0 +1,13 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/effects/weapon_vfx_burst.gd" id="1_wvb"]
+
+[node name="WeaponVfxBurst" type="Node2D"]
+z_index = 4
+script = ExtResource("1_wvb")
+
+[node name="EchoSprite" type="Sprite2D" parent="."]
+texture_filter = 1
+
+[node name="MainSprite" type="Sprite2D" parent="."]
+texture_filter = 1

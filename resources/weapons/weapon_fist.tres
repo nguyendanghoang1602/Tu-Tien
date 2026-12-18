@@ -1,0 +1,55 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3]
+
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/sfx_fist.wav" id="1_aa1aj"]
+[ext_resource type="Script" path="res://scripts/equipment/equipment_stats.gd" id="2_kw711"]
+[ext_resource type="Texture2D" path="res://assets/weapons/icons/fist_icon.png" id="3_jjdnj"]
+[ext_resource type="Script" path="res://scripts/weapons/weapon_data.gd" id="4_2b73h"]
+[ext_resource type="Texture2D" path="res://assets/weapons/sheets/fist_sheet.png" id="5_qqa6e"]
+
+[sub_resource type="Resource" id="Resource_todce"]
+script = ExtResource("2_kw711")
+physical_damage = 22.0
+attack_speed = 0.28
+crit_chance = 0.16
+defense = 12.0
+hp_bonus = 80
+move_speed_bonus = 14.0
+
+[sub_resource type="Resource" id="Resource_7uw8l"]
+script = ExtResource("2_kw711")
+physical_damage = 2.9
+defense = 1.0
+hp_bonus = 10
+
+[resource]
+script = ExtResource("4_2b73h")
+weapon_id = &"fist_gauntlets"
+display_name = "Mountain Breaker Gauntlets"
+vn_name = "Phá Sơn Quyền Sáo"
+category = 4
+attack_pattern = 4
+base_rarity = 1
+element = 5
+base_cooldown = 0.28
+active_delay = 0.04
+active_duration = 0.14
+reach = 28.0
+hitbox_width = 28.0
+hitbox_depth = 24.0
+knockback_force = 95.0
+combo_steps = 4
+locks_movement = false
+projectile_index = 7
+projectile_speed = 260.0
+projectile_range = 140.0
+base_stats = SubResource("Resource_todce")
+growth_per_level = SubResource("Resource_7uw8l")
+special_ability_names = PackedStringArray("Dragon Fist", "Mountain Breaking Punch", "Thousand Fist Storm")
+active_skill_energy_cost = 26.0
+active_skill_cooldown = 3.5
+active_skill_damage_mult = 2.0
+icon_texture = ExtResource("3_jjdnj")
+spritesheet_texture = ExtResource("5_qqa6e")
+attack_sfx = ExtResource("1_aa1aj")
+vfx_tint = Color(1, 0.78, 0.3, 1)
+description = "Close-quarters martial gauntlets unleashing rapid four-hit punch combos and golden qi shockwaves."

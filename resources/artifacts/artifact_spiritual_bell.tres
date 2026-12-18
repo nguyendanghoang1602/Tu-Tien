@@ -1,0 +1,44 @@
+[gd_resource type="Resource" script_class="ArtifactData" format=3]
+
+[ext_resource type="Script" path="res://scripts/equipment/equipment_stats.gd" id="1_tckq1"]
+[ext_resource type="Texture2D" path="res://assets/artifacts/spiritual_bell_icon.png" id="2_1uggy"]
+[ext_resource type="Script" path="res://scripts/artifacts/artifact_data.gd" id="3_8151c"]
+[ext_resource type="Texture2D" path="res://assets/artifacts/spiritual_bell_sheet.png" id="4_oxd6s"]
+
+[sub_resource type="Resource" id="Resource_mwt08"]
+script = ExtResource("1_tckq1")
+defense = 1.8
+hp_bonus = 12
+
+[sub_resource type="Resource" id="Resource_hfrib"]
+script = ExtResource("1_tckq1")
+defense = 20.0
+hp_bonus = 120
+elemental_resistance = 0.1
+cooldown_reduction = 0.07
+
+[resource]
+script = ExtResource("3_8151c")
+artifact_id = &"artifact_spiritual_bell"
+display_name = "Eastern Sovereign Bell"
+vn_name = "Đông Hoàng Pháp Chuông"
+category = 6
+active_behavior = 6
+base_rarity = 3
+element = 3
+passive_stats = SubResource("Resource_hfrib")
+growth_per_level = SubResource("Resource_mwt08")
+active_name = "Resonant Bell Shockwave"
+active_energy_cost = 40.0
+active_cooldown = 7.0
+active_duration = 2.0
+active_power = 46.0
+active_radius = 128.0
+damage_reduction_ratio = 0.2
+icon_texture = ExtResource("2_1uggy")
+spritesheet_texture = ExtResource("4_oxd6s")
+aura_color = Color(1, 0.85, 0.36, 1)
+orbit_radius = 35.0
+orbit_speed = 1.6
+passive_description = "Resonant bronze bell amplifying defense, vitality, and cooldown recovery."
+active_description = "Tolls a golden sound shockwave ring that disrupts enemies and grants brief 20% damage reduction."

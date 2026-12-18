@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ElementData" format=3]
+
+[ext_resource type="Script" path="res://scripts/elements/element_data.gd" id="1_7v0ep"]
+
+[resource]
+script = ExtResource("1_7v0ep")
+element_type = 6
+display_name = "Water"
+vn_name = "Thủy"
+color = Color(0.28, 0.68, 0.98, 1)
+status_effect = 6
+bonus_damage_ratio = 0.16
+status_duration = 3.0
+strong_against = 1
+weak_against = 3
+description = "Flowing currents that control enemy movement and sustain qi."

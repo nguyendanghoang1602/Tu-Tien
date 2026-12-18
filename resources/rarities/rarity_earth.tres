@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="RarityData" format=3]
+
+[ext_resource type="Script" path="res://scripts/progression/rarity_data.gd" id="1_ur5dy"]
+
+[resource]
+script = ExtResource("1_ur5dy")
+tier = 3
+display_name = "Earth"
+vn_name = "Địa Phẩm"
+name_prefix = "Earth"
+color = Color(0.76, 0.48, 0.98, 1)
+frame_color = Color(0.56, 0.3, 0.8, 1)
+stat_multiplier = 1.8
+max_level = 50
+max_refinement = 11
+refinement_base_success_rate = 0.74
+spirit_eligible = true
+aura_intensity = 0.6

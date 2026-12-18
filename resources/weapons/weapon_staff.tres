@@ -1,0 +1,54 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3]
+
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/sfx_staff.wav" id="1_g3b4w"]
+[ext_resource type="Script" path="res://scripts/equipment/equipment_stats.gd" id="2_p1t5y"]
+[ext_resource type="Texture2D" path="res://assets/weapons/icons/staff_icon.png" id="3_d8top"]
+[ext_resource type="Script" path="res://scripts/weapons/weapon_data.gd" id="4_5r6ch"]
+[ext_resource type="Texture2D" path="res://assets/weapons/sheets/staff_sheet.png" id="5_rec73"]
+
+[sub_resource type="Resource" id="Resource_4y70i"]
+script = ExtResource("2_p1t5y")
+physical_damage = 10.0
+magical_damage = 36.0
+elemental_damage = 0.2
+cooldown_reduction = 0.08
+max_spiritual_energy = 65.0
+skill_effectiveness = 0.15
+
+[sub_resource type="Resource" id="Resource_bxc78"]
+script = ExtResource("2_p1t5y")
+magical_damage = 4.4
+max_spiritual_energy = 5.0
+skill_effectiveness = 0.01
+
+[resource]
+script = ExtResource("4_5r6ch")
+weapon_id = &"staff_spirit"
+display_name = "Mystic Spirit Staff"
+vn_name = "Huyền Linh Trượng"
+category = 6
+attack_pattern = 6
+base_rarity = 2
+element = 7
+base_cooldown = 0.52
+active_delay = 0.08
+active_duration = 0.18
+reach = 46.0
+hitbox_width = 34.0
+hitbox_depth = 34.0
+knockback_force = 70.0
+locks_movement = false
+projectile_index = 4
+projectile_speed = 310.0
+projectile_range = 330.0
+base_stats = SubResource("Resource_4y70i")
+growth_per_level = SubResource("Resource_bxc78")
+special_ability_names = PackedStringArray("Spiritual Beam", "Elemental Nova", "Heavenly Barrier")
+active_skill_energy_cost = 38.0
+active_skill_cooldown = 4.6
+active_skill_damage_mult = 2.2
+icon_texture = ExtResource("3_d8top")
+spritesheet_texture = ExtResource("5_rec73")
+attack_sfx = ExtResource("1_g3b4w")
+vfx_tint = Color(0.84, 0.54, 1, 1)
+description = "Arcane cultivation staff channeling luminous spiritual orbs, elemental novas, and protective barriers."

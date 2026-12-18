@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ElementData" format=3]
+
+[ext_resource type="Script" path="res://scripts/elements/element_data.gd" id="1_f75c4"]
+
+[resource]
+script = ExtResource("1_f75c4")
+element_type = 4
+display_name = "Wind"
+vn_name = "Phong"
+color = Color(0.45, 0.94, 0.72, 1)
+status_effect = 4
+bonus_damage_ratio = 0.16
+status_duration = 3.0
+strong_against = 5
+weak_against = 2
+description = "Razor gales that slice across distance and repel enemies."

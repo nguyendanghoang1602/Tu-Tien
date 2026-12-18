@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="ElementData" format=3]
+
+[ext_resource type="Script" path="res://scripts/elements/element_data.gd" id="1_tfvou"]
+
+[resource]
+script = ExtResource("1_tfvou")
+element_type = 7
+display_name = "Light"
+vn_name = "Quang"
+color = Color(1, 0.93, 0.58, 1)
+status_effect = 7
+bonus_damage_ratio = 0.16
+status_duration = 3.0
+strong_against = 8
+description = "Pure radiant dao energy that purifies corruption."

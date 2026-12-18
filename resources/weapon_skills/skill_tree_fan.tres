@@ -1,0 +1,199 @@
+[gd_resource type="Resource" script_class="WeaponSkillTree" format=3]
+
+[ext_resource type="Script" path="res://scripts/weapon_skills/weapon_skill_tree.gd" id="1_ei6r6"]
+[ext_resource type="Script" path="res://scripts/weapon_skills/weapon_skill_data.gd" id="2_du0uu"]
+[ext_resource type="Script" path="res://scripts/equipment/equipment_stats.gd" id="3_imau0"]
+
+[sub_resource type="Resource" id="Resource_op7ji"]
+script = ExtResource("3_imau0")
+magical_damage = 4.2
+
+[sub_resource type="Resource" id="Resource_ea3yp"]
+script = ExtResource("2_du0uu")
+skill_id = &"fan_basic_1"
+display_name = "Razor Breeze"
+weapon_category = 5
+passive_stats_per_rank = SubResource("Resource_op7ji")
+description = "Basic foundation upgrade strengthening core fan strikes."
+
+[sub_resource type="Resource" id="Resource_qm724"]
+script = ExtResource("3_imau0")
+move_speed_bonus = 6.0
+
+[sub_resource type="Resource" id="Resource_yrhml"]
+script = ExtResource("2_du0uu")
+skill_id = &"fan_basic_2"
+display_name = "Featherlight Step"
+weapon_category = 5
+prerequisite_skill_id = &"fan_basic_1"
+required_weapon_level = 5
+passive_stats_per_rank = SubResource("Resource_qm724")
+description = "Basic foundation upgrade strengthening core fan strikes."
+
+[sub_resource type="Resource" id="Resource_83two"]
+script = ExtResource("3_imau0")
+attack_speed = 0.04
+
+[sub_resource type="Resource" id="Resource_u2b4m"]
+script = ExtResource("2_du0uu")
+skill_id = &"fan_basic_3"
+display_name = "Gale Momentum"
+weapon_category = 5
+prerequisite_skill_id = &"fan_basic_2"
+required_weapon_level = 10
+passive_stats_per_rank = SubResource("Resource_83two")
+description = "Basic foundation upgrade strengthening core fan strikes."
+
+[sub_resource type="Resource" id="Resource_2f1fg"]
+script = ExtResource("2_du0uu")
+skill_id = &"fan_active_1"
+display_name = "Wind Blade"
+skill_type = 1
+weapon_category = 5
+spiritual_energy_cost = 26.0
+cooldown = 3.5
+damage_coefficient = 1.85
+vfx_type = &"wind_blade"
+description = "Active fan technique dealing 185% damage for 26 Qi."
+
+[sub_resource type="Resource" id="Resource_4ut4p"]
+script = ExtResource("2_du0uu")
+skill_id = &"fan_active_2"
+display_name = "Thousand Leaf Storm"
+skill_type = 1
+weapon_category = 5
+prerequisite_skill_id = &"fan_basic_1"
+required_weapon_level = 10
+spiritual_energy_cost = 38.0
+cooldown = 5.4
+damage_coefficient = 2.3
+vfx_type = &"leaf_storm"
+description = "Active fan technique dealing 230% damage for 38 Qi."
+
+[sub_resource type="Resource" id="Resource_yj32d"]
+script = ExtResource("2_du0uu")
+skill_id = &"fan_active_3"
+display_name = "Zephyr Push"
+skill_type = 1
+weapon_category = 5
+prerequisite_skill_id = &"fan_basic_1"
+required_weapon_level = 18
+spiritual_energy_cost = 30.0
+cooldown = 4.2
+damage_coefficient = 1.95
+vfx_type = &"wind_blade"
+description = "Active fan technique dealing 195% damage for 30 Qi."
+
+[sub_resource type="Resource" id="Resource_rh3xi"]
+script = ExtResource("3_imau0")
+cooldown_reduction = 0.03
+
+[sub_resource type="Resource" id="Resource_nopmc"]
+script = ExtResource("2_du0uu")
+skill_id = &"fan_passive_1"
+display_name = "Harmonious Gale"
+skill_type = 2
+weapon_category = 5
+prerequisite_skill_id = &"fan_basic_1"
+required_weapon_level = 5
+passive_stats_per_rank = SubResource("Resource_rh3xi")
+description = "Passive cultivation art granting permanent bonuses while wielding a fan."
+
+[sub_resource type="Resource" id="Resource_a2dqm"]
+script = ExtResource("3_imau0")
+elemental_damage = 0.05
+
+[sub_resource type="Resource" id="Resource_vfaf1"]
+script = ExtResource("2_du0uu")
+skill_id = &"fan_passive_2"
+display_name = "Wind Affinity"
+skill_type = 2
+weapon_category = 5
+prerequisite_skill_id = &"fan_basic_1"
+required_weapon_level = 15
+passive_stats_per_rank = SubResource("Resource_a2dqm")
+description = "Passive cultivation art granting permanent bonuses while wielding a fan."
+
+[sub_resource type="Resource" id="Resource_qgu5q"]
+script = ExtResource("3_imau0")
+move_speed_bonus = 8.0
+elemental_resistance = 0.03
+
+[sub_resource type="Resource" id="Resource_f0wnd"]
+script = ExtResource("2_du0uu")
+skill_id = &"fan_passive_3"
+display_name = "Graceful Evasion"
+skill_type = 2
+weapon_category = 5
+prerequisite_skill_id = &"fan_basic_1"
+required_weapon_level = 25
+passive_stats_per_rank = SubResource("Resource_qgu5q")
+description = "Passive cultivation art granting permanent bonuses while wielding a fan."
+
+[sub_resource type="Resource" id="Resource_tnckn"]
+script = ExtResource("3_imau0")
+magical_damage = 7.0
+cooldown_reduction = 0.02
+
+[sub_resource type="Resource" id="Resource_pboce"]
+script = ExtResource("2_du0uu")
+skill_id = &"fan_advanced_1"
+display_name = "Twin Cyclone Slash"
+skill_type = 3
+weapon_category = 5
+prerequisite_skill_id = &"fan_active_1"
+required_weapon_level = 20
+max_rank = 3
+spiritual_energy_cost = 42.0
+cooldown = 6.0
+damage_coefficient = 2.5
+passive_stats_per_rank = SubResource("Resource_tnckn")
+vfx_type = &"fan_advanced"
+description = "Advanced fan secret art blending passive mastery and active burst."
+
+[sub_resource type="Resource" id="Resource_c3a56"]
+script = ExtResource("3_imau0")
+elemental_damage = 0.06
+
+[sub_resource type="Resource" id="Resource_fxpgk"]
+script = ExtResource("2_du0uu")
+skill_id = &"fan_advanced_2"
+display_name = "Emerald Gale Barrage"
+skill_type = 3
+weapon_category = 5
+prerequisite_skill_id = &"fan_active_1"
+required_weapon_level = 30
+max_rank = 3
+spiritual_energy_cost = 46.0
+cooldown = 6.5
+damage_coefficient = 2.65
+passive_stats_per_rank = SubResource("Resource_c3a56")
+vfx_type = &"fan_advanced"
+description = "Advanced fan secret art blending passive mastery and active burst."
+
+[sub_resource type="Resource" id="Resource_8tjfe"]
+script = ExtResource("3_imau0")
+magical_damage = 14.0
+elemental_damage = 0.12
+
+[sub_resource type="Resource" id="Resource_n5w52"]
+script = ExtResource("2_du0uu")
+skill_id = &"fan_ultimate"
+display_name = "Heavenly Tornado"
+skill_type = 4
+weapon_category = 5
+prerequisite_skill_id = &"fan_advanced_1"
+required_weapon_level = 35
+max_rank = 3
+spiritual_energy_cost = 68.0
+cooldown = 10.4
+damage_coefficient = 3.45
+passive_stats_per_rank = SubResource("Resource_8tjfe")
+vfx_type = &"fan_ultimate"
+description = "Supreme ultimate technique of the Fan Dao."
+
+[resource]
+script = ExtResource("1_ei6r6")
+weapon_category = 5
+tree_name = "Folding Fan Skill Tree (Phiến Đạo)"
+skills = Array[ExtResource("2_du0uu")]([SubResource("Resource_ea3yp"), SubResource("Resource_yrhml"), SubResource("Resource_u2b4m"), SubResource("Resource_2f1fg"), SubResource("Resource_4ut4p"), SubResource("Resource_yj32d"), SubResource("Resource_nopmc"), SubResource("Resource_vfaf1"), SubResource("Resource_f0wnd"), SubResource("Resource_pboce"), SubResource("Resource_fxpgk"), SubResource("Resource_n5w52")])

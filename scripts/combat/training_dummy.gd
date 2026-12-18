@@ -19,6 +19,7 @@ var is_defeated: bool = false
 var _hit_count: int = 0
 var _base_sprite_position: Vector2 = Vector2.ZERO
 var _flash_tween: Tween = null
+var _overhead_fill: ColorRect = null
 
 
 func _ready() -> void:
@@ -32,6 +33,36 @@ func _ready() -> void:
 		hurtbox.add_to_group(&"damageable")
 		hurtbox.set_meta(&"damage_target", self)
 
+	_create_overhead_health_bar()
+
+
+func _create_overhead_health_bar() -> void:
+	var border := ColorRect.new()
+	border.name = "OverheadHpFrame"
+	border.position = Vector2(-20.0, -56.0)
+	border.size = Vector2(40.0, 7.0)
+	border.color = Color(0.82, 0.65, 0.32, 0.95)
+	border.z_index = 12
+	add_child(border)
+
+	var bg := ColorRect.new()
+	bg.position = Vector2(1.0, 1.0)
+	bg.size = Vector2(38.0, 5.0)
+	bg.color = Color(0.10, 0.10, 0.14, 1.0)
+	border.add_child(bg)
+
+	_overhead_fill = ColorRect.new()
+	_overhead_fill.position = Vector2(1.0, 1.0)
+	_overhead_fill.size = Vector2(38.0, 5.0)
+	_overhead_fill.color = Color(0.88, 0.22, 0.24, 1.0)
+	border.add_child(_overhead_fill)
+
+
+func _refresh_overhead_bar() -> void:
+	if _overhead_fill != null:
+		var ratio: float = clampf(float(current_health) / float(maxi(max_health, 1)), 0.0, 1.0)
+		_overhead_fill.size.x = 38.0 * ratio
+
 
 ## Reusable damage-receiving contract. Validates amount and triggers visual feedback.
 func take_damage(amount: int, source: Node = null) -> void:
@@ -40,6 +71,7 @@ func take_damage(amount: int, source: Node = null) -> void:
 
 	current_health = maxi(current_health - amount, 0)
 	_hit_count += 1
+	_refresh_overhead_bar()
 	damaged.emit(amount, current_health, source)
 
 	_play_hit_feedback(amount)
@@ -86,6 +118,7 @@ func _enter_defeated_state() -> void:
 func _restore_dummy() -> void:
 	current_health = max_health
 	is_defeated = false
+	_refresh_overhead_bar()
 
 	if sprite != null:
 		sprite.modulate = Color.WHITE
@@ -95,21 +128,21 @@ func _restore_dummy() -> void:
 	restored.emit()
 
 
-func _spawn_damage_popup(text: String, color: Color, start_offset: Vector2 = Vector2(0.0, -44.0)) -> void:
+func _spawn_damage_popup(text: String, color: Color, start_offset: Vector2 = Vector2(0.0, -58.0)) -> void:
 	var label := Label.new()
 	label.text = text
 	label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	label.position = start_offset + Vector2(-28.0, 0.0)
-	label.custom_minimum_size = Vector2(56.0, 16.0)
+	label.position = start_offset + Vector2(-36.0 + randf_range(-6.0, 6.0), 0.0)
+	label.custom_minimum_size = Vector2(72.0, 20.0)
 	label.z_index = 20
 	label.add_theme_color_override("font_color", color)
-	label.add_theme_color_override("font_outline_color", Color(0.08, 0.1, 0.14, 1.0))
-	label.add_theme_constant_override("outline_size", 3)
-	label.add_theme_font_size_override("font_size", 12)
+	label.add_theme_color_override("font_outline_color", Color(0.05, 0.06, 0.10, 1.0))
+	label.add_theme_constant_override("outline_size", 4)
+	label.add_theme_font_size_override("font_size", 15)
 	add_child(label)
 
 	var tween := create_tween()
 	tween.set_parallel(true)
-	tween.tween_property(label, "position:y", label.position.y - 20.0, 0.55)
-	tween.tween_property(label, "modulate:a", 0.0, 0.55)
+	tween.tween_property(label, "position:y", label.position.y - 26.0, 0.65)
+	tween.tween_property(label, "modulate:a", 0.0, 0.65)
 	tween.chain().tween_callback(label.queue_free)

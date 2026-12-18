@@ -1,0 +1,40 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3]
+
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/sfx_sword.wav" id="1_8loia"]
+[ext_resource type="Script" path="res://scripts/equipment/equipment_stats.gd" id="2_7n4ym"]
+[ext_resource type="Texture2D" path="res://assets/weapons/icons/sword_icon.png" id="3_n253v"]
+[ext_resource type="Script" path="res://scripts/weapons/weapon_data.gd" id="4_ixqoy"]
+[ext_resource type="Texture2D" path="res://assets/weapons/sheets/sword_sheet.png" id="5_n00oy"]
+
+[sub_resource type="Resource" id="Resource_g5ocj"]
+script = ExtResource("2_7n4ym")
+physical_damage = 25.0
+magical_damage = 10.0
+attack_speed = 0.08
+crit_chance = 0.1
+crit_damage = 0.15
+max_spiritual_energy = 15.0
+
+[sub_resource type="Resource" id="Resource_a7lns"]
+script = ExtResource("2_7n4ym")
+physical_damage = 3.2
+magical_damage = 1.5
+crit_chance = 0.003
+
+[resource]
+script = ExtResource("4_ixqoy")
+display_name = "Azure Cloud Sword"
+vn_name = "Thanh Vân Kiếm"
+active_delay = 0.06
+knockback_force = 65.0
+projectile_speed = 320.0
+base_stats = SubResource("Resource_g5ocj")
+growth_per_level = SubResource("Resource_a7lns")
+special_ability_names = PackedStringArray("Sword Wave", "Sword Rain", "Sword Storm")
+active_skill_energy_cost = 28.0
+active_skill_cooldown = 3.8
+active_skill_damage_mult = 1.9
+icon_texture = ExtResource("3_n253v")
+spritesheet_texture = ExtResource("5_n00oy")
+attack_sfx = ExtResource("1_8loia")
+description = "Balanced cultivation sword excelling in swift directional slashes, Sword Qi finishers, and sword formations."

@@ -1,0 +1,55 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3]
+
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/sfx_saber.wav" id="1_wwrrj"]
+[ext_resource type="Script" path="res://scripts/equipment/equipment_stats.gd" id="2_5mkto"]
+[ext_resource type="Texture2D" path="res://assets/weapons/icons/saber_icon.png" id="3_mlnq8"]
+[ext_resource type="Script" path="res://scripts/weapons/weapon_data.gd" id="4_udpmw"]
+[ext_resource type="Texture2D" path="res://assets/weapons/sheets/saber_sheet.png" id="5_4ur6l"]
+
+[sub_resource type="Resource" id="Resource_02lmf"]
+script = ExtResource("2_5mkto")
+physical_damage = 40.0
+magical_damage = 8.0
+attack_speed = -0.1
+crit_chance = 0.12
+crit_damage = 0.35
+defense = 6.0
+elemental_damage = 0.12
+
+[sub_resource type="Resource" id="Resource_w6swg"]
+script = ExtResource("2_5mkto")
+physical_damage = 4.8
+crit_damage = 0.01
+defense = 0.8
+
+[resource]
+script = ExtResource("4_udpmw")
+weapon_id = &"saber_cleaver"
+display_name = "Blazing Dragon Saber"
+vn_name = "Viêm Long Đao"
+category = 1
+attack_pattern = 1
+base_rarity = 1
+element = 1
+base_cooldown = 0.64
+active_delay = 0.11
+active_duration = 0.24
+reach = 44.0
+hitbox_width = 54.0
+hitbox_depth = 34.0
+knockback_force = 155.0
+combo_steps = 2
+projectile_index = 1
+projectile_speed = 270.0
+projectile_range = 195.0
+base_stats = SubResource("Resource_02lmf")
+growth_per_level = SubResource("Resource_w6swg")
+special_ability_names = PackedStringArray("Crescent Slash", "Earth Cleaver", "Golden Saber Storm")
+active_skill_energy_cost = 34.0
+active_skill_cooldown = 4.5
+active_skill_damage_mult = 2.3
+icon_texture = ExtResource("3_mlnq8")
+spritesheet_texture = ExtResource("5_4ur6l")
+attack_sfx = ExtResource("1_wwrrj")
+vfx_tint = Color(1, 0.62, 0.22, 1)
+description = "Heavy broad-backed saber delivering wide sweeping cleaves, blistering burst damage, and crushing knockback."

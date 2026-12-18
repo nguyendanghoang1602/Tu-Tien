@@ -1,0 +1,41 @@
+[gd_resource type="Resource" script_class="ArtifactData" format=3]
+
+[ext_resource type="Script" path="res://scripts/equipment/equipment_stats.gd" id="1_nwiut"]
+[ext_resource type="Texture2D" path="res://assets/artifacts/talismans_icon.png" id="2_hc8ny"]
+[ext_resource type="Script" path="res://scripts/artifacts/artifact_data.gd" id="3_6ys1p"]
+[ext_resource type="Texture2D" path="res://assets/artifacts/talismans_sheet.png" id="4_ol2ca"]
+
+[sub_resource type="Resource" id="Resource_1qwtd"]
+script = ExtResource("1_nwiut")
+magical_damage = 2.5
+elemental_damage = 0.008
+
+[sub_resource type="Resource" id="Resource_qqybn"]
+script = ExtResource("1_nwiut")
+magical_damage = 20.0
+elemental_damage = 0.18
+skill_effectiveness = 0.12
+
+[resource]
+script = ExtResource("3_6ys1p")
+artifact_id = &"artifact_talismans"
+display_name = "Five-Element Spirit Talismans"
+vn_name = "Ngũ Hành Phù Lục"
+category = 5
+active_behavior = 5
+base_rarity = 2
+element = 1
+passive_stats = SubResource("Resource_qqybn")
+growth_per_level = SubResource("Resource_1qwtd")
+active_name = "Elemental Talisman Seal"
+active_energy_cost = 38.0
+active_cooldown = 5.5
+active_duration = 2.5
+active_power = 52.0
+icon_texture = ExtResource("2_hc8ny")
+spritesheet_texture = ExtResource("4_ol2ca")
+aura_color = Color(1, 0.44, 0.24, 1)
+orbit_radius = 31.0
+orbit_speed = 2.4
+passive_description = "Sacred crimson seals boosting elemental damage and magical skill potency."
+active_description = "Manifests a blazing talisman seal ahead that detonates in an elemental burst."

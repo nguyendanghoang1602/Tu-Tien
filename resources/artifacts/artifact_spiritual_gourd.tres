@@ -1,0 +1,41 @@
+[gd_resource type="Resource" script_class="ArtifactData" format=3]
+
+[ext_resource type="Script" path="res://scripts/equipment/equipment_stats.gd" id="1_3osa2"]
+[ext_resource type="Texture2D" path="res://assets/artifacts/spiritual_gourd_icon.png" id="2_b4s5o"]
+[ext_resource type="Script" path="res://scripts/artifacts/artifact_data.gd" id="3_xpq4g"]
+[ext_resource type="Texture2D" path="res://assets/artifacts/spiritual_gourd_sheet.png" id="4_oghvc"]
+
+[sub_resource type="Resource" id="Resource_67hhu"]
+script = ExtResource("1_3osa2")
+magical_damage = 1.8
+max_spiritual_energy = 5.5
+
+[sub_resource type="Resource" id="Resource_nlupg"]
+script = ExtResource("1_3osa2")
+magical_damage = 14.0
+hp_regen = 2.5
+cooldown_reduction = 0.06
+max_spiritual_energy = 60.0
+
+[resource]
+script = ExtResource("3_xpq4g")
+artifact_id = &"artifact_spiritual_gourd"
+display_name = "Immortal Spirit Gourd"
+vn_name = "Tiên Linh Hồ Lô"
+category = 4
+active_behavior = 4
+element = 6
+passive_stats = SubResource("Resource_nlupg")
+growth_per_level = SubResource("Resource_67hhu")
+active_name = "Gourd Qi Release"
+active_energy_cost = 25.0
+active_duration = 2.2
+active_power = 36.0
+active_radius = 150.0
+icon_texture = ExtResource("2_b4s5o")
+spritesheet_texture = ExtResource("4_oghvc")
+aura_color = Color(0.95, 0.66, 0.25, 1)
+orbit_radius = 30.0
+orbit_speed = 1.9
+passive_description = "Stores ambient qi, increasing Max Spiritual Energy, cooldown reduction, and regeneration."
+active_description = "Unleashes a spread of condensed spirit bolts and siphons 20 Spiritual Energy back to the caster."

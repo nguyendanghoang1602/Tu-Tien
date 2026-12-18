@@ -1,0 +1,185 @@
+[gd_resource type="Resource" script_class="WeaponSkillTree" format=3]
+
+[ext_resource type="Script" path="res://scripts/weapon_skills/weapon_skill_tree.gd" id="1_l3t76"]
+[ext_resource type="Script" path="res://scripts/weapon_skills/weapon_skill_data.gd" id="2_xk7h1"]
+[ext_resource type="Script" path="res://scripts/equipment/equipment_stats.gd" id="3_13iax"]
+
+[sub_resource type="Resource" id="Resource_q60o8"]
+script = ExtResource("3_13iax")
+physical_damage = 4.0
+
+[sub_resource type="Resource" id="Resource_xbedc"]
+script = ExtResource("2_xk7h1")
+skill_id = &"sword_basic_1"
+display_name = "Sharp Edge I"
+passive_stats_per_rank = SubResource("Resource_q60o8")
+description = "Basic foundation upgrade strengthening core sword strikes."
+
+[sub_resource type="Resource" id="Resource_cepre"]
+script = ExtResource("3_13iax")
+attack_speed = 0.04
+
+[sub_resource type="Resource" id="Resource_8dmr0"]
+script = ExtResource("2_xk7h1")
+skill_id = &"sword_basic_2"
+display_name = "Swift Draw"
+prerequisite_skill_id = &"sword_basic_1"
+required_weapon_level = 5
+passive_stats_per_rank = SubResource("Resource_cepre")
+description = "Basic foundation upgrade strengthening core sword strikes."
+
+[sub_resource type="Resource" id="Resource_dpolf"]
+script = ExtResource("3_13iax")
+magical_damage = 3.5
+attack_range = 4.0
+
+[sub_resource type="Resource" id="Resource_pjlba"]
+script = ExtResource("2_xk7h1")
+skill_id = &"sword_basic_3"
+display_name = "Sword Qi Focus"
+prerequisite_skill_id = &"sword_basic_2"
+required_weapon_level = 10
+passive_stats_per_rank = SubResource("Resource_dpolf")
+description = "Basic foundation upgrade strengthening core sword strikes."
+
+[sub_resource type="Resource" id="Resource_a7d8k"]
+script = ExtResource("2_xk7h1")
+skill_id = &"sword_active_1"
+display_name = "Sword Wave"
+skill_type = 1
+spiritual_energy_cost = 26.0
+cooldown = 3.6
+damage_coefficient = 1.85
+description = "Active sword technique dealing 185% damage for 26 Qi."
+
+[sub_resource type="Resource" id="Resource_vtry8"]
+script = ExtResource("2_xk7h1")
+skill_id = &"sword_active_2"
+display_name = "Sword Rain"
+skill_type = 1
+prerequisite_skill_id = &"sword_basic_1"
+required_weapon_level = 10
+spiritual_energy_cost = 38.0
+cooldown = 5.5
+damage_coefficient = 2.25
+vfx_type = &"sword_rain"
+description = "Active sword technique dealing 225% damage for 38 Qi."
+
+[sub_resource type="Resource" id="Resource_k2y2w"]
+script = ExtResource("2_xk7h1")
+skill_id = &"sword_active_3"
+display_name = "Azure Cross Slash"
+skill_type = 1
+prerequisite_skill_id = &"sword_basic_1"
+required_weapon_level = 18
+spiritual_energy_cost = 32.0
+cooldown = 4.4
+damage_coefficient = 2.05
+description = "Active sword technique dealing 205% damage for 32 Qi."
+
+[sub_resource type="Resource" id="Resource_dhehn"]
+script = ExtResource("3_13iax")
+crit_chance = 0.03
+
+[sub_resource type="Resource" id="Resource_p0ve5"]
+script = ExtResource("2_xk7h1")
+skill_id = &"sword_passive_1"
+display_name = "Calm Sword Heart"
+skill_type = 2
+prerequisite_skill_id = &"sword_basic_1"
+required_weapon_level = 5
+passive_stats_per_rank = SubResource("Resource_dhehn")
+description = "Passive cultivation art granting permanent bonuses while wielding a sword."
+
+[sub_resource type="Resource" id="Resource_fgx1u"]
+script = ExtResource("3_13iax")
+max_spiritual_energy = 18.0
+
+[sub_resource type="Resource" id="Resource_u5jig"]
+script = ExtResource("2_xk7h1")
+skill_id = &"sword_passive_2"
+display_name = "Flowing Meridians"
+skill_type = 2
+prerequisite_skill_id = &"sword_basic_1"
+required_weapon_level = 15
+passive_stats_per_rank = SubResource("Resource_fgx1u")
+description = "Passive cultivation art granting permanent bonuses while wielding a sword."
+
+[sub_resource type="Resource" id="Resource_m0x20"]
+script = ExtResource("3_13iax")
+crit_damage = 0.1
+
+[sub_resource type="Resource" id="Resource_7r8wp"]
+script = ExtResource("2_xk7h1")
+skill_id = &"sword_passive_3"
+display_name = "Keen Blade Rhythm"
+skill_type = 2
+prerequisite_skill_id = &"sword_basic_1"
+required_weapon_level = 25
+passive_stats_per_rank = SubResource("Resource_m0x20")
+description = "Passive cultivation art granting permanent bonuses while wielding a sword."
+
+[sub_resource type="Resource" id="Resource_o0m1t"]
+script = ExtResource("3_13iax")
+physical_damage = 6.0
+skill_effectiveness = 0.06
+
+[sub_resource type="Resource" id="Resource_t0y38"]
+script = ExtResource("2_xk7h1")
+skill_id = &"sword_advanced_1"
+display_name = "Ten-Step Sword Intent"
+skill_type = 3
+prerequisite_skill_id = &"sword_active_1"
+required_weapon_level = 20
+max_rank = 3
+spiritual_energy_cost = 42.0
+cooldown = 6.2
+damage_coefficient = 2.55
+passive_stats_per_rank = SubResource("Resource_o0m1t")
+vfx_type = &"sword_advanced"
+description = "Advanced sword secret art blending passive mastery and active burst."
+
+[sub_resource type="Resource" id="Resource_fvq0p"]
+script = ExtResource("3_13iax")
+attack_speed = 0.05
+crit_chance = 0.04
+
+[sub_resource type="Resource" id="Resource_wue4h"]
+script = ExtResource("2_xk7h1")
+skill_id = &"sword_advanced_2"
+display_name = "Cloud-Splitting Flash"
+skill_type = 3
+prerequisite_skill_id = &"sword_active_1"
+required_weapon_level = 30
+max_rank = 3
+spiritual_energy_cost = 46.0
+cooldown = 6.8
+damage_coefficient = 2.7
+passive_stats_per_rank = SubResource("Resource_fvq0p")
+vfx_type = &"sword_advanced"
+description = "Advanced sword secret art blending passive mastery and active burst."
+
+[sub_resource type="Resource" id="Resource_0fvjn"]
+script = ExtResource("3_13iax")
+physical_damage = 12.0
+crit_damage = 0.18
+
+[sub_resource type="Resource" id="Resource_kdw4y"]
+script = ExtResource("2_xk7h1")
+skill_id = &"sword_ultimate"
+display_name = "Sword Storm"
+skill_type = 4
+prerequisite_skill_id = &"sword_advanced_1"
+required_weapon_level = 35
+max_rank = 3
+spiritual_energy_cost = 68.0
+cooldown = 10.5
+damage_coefficient = 3.4
+passive_stats_per_rank = SubResource("Resource_0fvjn")
+vfx_type = &"sword_ultimate"
+description = "Supreme ultimate technique of the Sword Dao."
+
+[resource]
+script = ExtResource("1_l3t76")
+tree_name = "Sword Cultivation Skill Tree (Kiếm Đạo)"
+skills = Array[ExtResource("2_xk7h1")]([SubResource("Resource_xbedc"), SubResource("Resource_8dmr0"), SubResource("Resource_pjlba"), SubResource("Resource_a7d8k"), SubResource("Resource_vtry8"), SubResource("Resource_k2y2w"), SubResource("Resource_p0ve5"), SubResource("Resource_u5jig"), SubResource("Resource_7r8wp"), SubResource("Resource_t0y38"), SubResource("Resource_wue4h"), SubResource("Resource_kdw4y")])

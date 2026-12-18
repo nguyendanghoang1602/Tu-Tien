@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="ElementData" format=3]
+
+[ext_resource type="Script" path="res://scripts/elements/element_data.gd" id="1_ddpxm"]
+
+[resource]
+script = ExtResource("1_ddpxm")
+element_type = 2
+display_name = "Ice"
+vn_name = "Băng"
+color = Color(0.56, 0.88, 1, 1)
+status_effect = 2
+bonus_damage_ratio = 0.16
+status_duration = 3.0
+strong_against = 4
+weak_against = 1
+description = "Chills meridian flow and slows enemy reactions."

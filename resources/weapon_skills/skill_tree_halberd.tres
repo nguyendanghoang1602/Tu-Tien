@@ -1,0 +1,202 @@
+[gd_resource type="Resource" script_class="WeaponSkillTree" format=3]
+
+[ext_resource type="Script" path="res://scripts/weapon_skills/weapon_skill_tree.gd" id="1_asxyf"]
+[ext_resource type="Script" path="res://scripts/weapon_skills/weapon_skill_data.gd" id="2_n8lit"]
+[ext_resource type="Script" path="res://scripts/equipment/equipment_stats.gd" id="3_x4vsn"]
+
+[sub_resource type="Resource" id="Resource_jj0hd"]
+script = ExtResource("3_x4vsn")
+physical_damage = 5.0
+attack_range = 4.0
+
+[sub_resource type="Resource" id="Resource_pqw7u"]
+script = ExtResource("2_n8lit")
+skill_id = &"halberd_basic_1"
+display_name = "Wide Sweep"
+weapon_category = 3
+passive_stats_per_rank = SubResource("Resource_jj0hd")
+description = "Basic foundation upgrade strengthening core halberd strikes."
+
+[sub_resource type="Resource" id="Resource_43335"]
+script = ExtResource("3_x4vsn")
+attack_speed = 0.03
+defense = 2.5
+
+[sub_resource type="Resource" id="Resource_th38j"]
+script = ExtResource("2_n8lit")
+skill_id = &"halberd_basic_2"
+display_name = "Balanced Polearm"
+weapon_category = 3
+prerequisite_skill_id = &"halberd_basic_1"
+required_weapon_level = 5
+passive_stats_per_rank = SubResource("Resource_43335")
+description = "Basic foundation upgrade strengthening core halberd strikes."
+
+[sub_resource type="Resource" id="Resource_6ie7k"]
+script = ExtResource("3_x4vsn")
+hp_bonus = 35
+
+[sub_resource type="Resource" id="Resource_5ia01"]
+script = ExtResource("2_n8lit")
+skill_id = &"halberd_basic_3"
+display_name = "Earth Stance"
+weapon_category = 3
+prerequisite_skill_id = &"halberd_basic_2"
+required_weapon_level = 10
+passive_stats_per_rank = SubResource("Resource_6ie7k")
+description = "Basic foundation upgrade strengthening core halberd strikes."
+
+[sub_resource type="Resource" id="Resource_cxrk8"]
+script = ExtResource("2_n8lit")
+skill_id = &"halberd_active_1"
+display_name = "Heaven Splitter"
+skill_type = 1
+weapon_category = 3
+spiritual_energy_cost = 34.0
+cooldown = 4.6
+damage_coefficient = 2.2
+vfx_type = &"heaven_splitter"
+description = "Active halberd technique dealing 220% damage for 34 Qi."
+
+[sub_resource type="Resource" id="Resource_kh4hc"]
+script = ExtResource("2_n8lit")
+skill_id = &"halberd_active_2"
+display_name = "Crescent Sweep"
+skill_type = 1
+weapon_category = 3
+prerequisite_skill_id = &"halberd_basic_1"
+required_weapon_level = 10
+spiritual_energy_cost = 32.0
+cooldown = 4.4
+damage_coefficient = 2.05
+vfx_type = &"crescent_sweep"
+description = "Active halberd technique dealing 205% damage for 32 Qi."
+
+[sub_resource type="Resource" id="Resource_qrubw"]
+script = ExtResource("2_n8lit")
+skill_id = &"halberd_active_3"
+display_name = "Sovereign Impale"
+skill_type = 1
+weapon_category = 3
+prerequisite_skill_id = &"halberd_basic_1"
+required_weapon_level = 18
+spiritual_energy_cost = 38.0
+cooldown = 5.4
+damage_coefficient = 2.35
+vfx_type = &"heaven_splitter"
+description = "Active halberd technique dealing 235% damage for 38 Qi."
+
+[sub_resource type="Resource" id="Resource_sa60c"]
+script = ExtResource("3_x4vsn")
+defense = 5.0
+hp_bonus = 50
+
+[sub_resource type="Resource" id="Resource_nolev"]
+script = ExtResource("2_n8lit")
+skill_id = &"halberd_passive_1"
+display_name = "Battlefield Presence"
+skill_type = 2
+weapon_category = 3
+prerequisite_skill_id = &"halberd_basic_1"
+required_weapon_level = 5
+passive_stats_per_rank = SubResource("Resource_sa60c")
+description = "Passive cultivation art granting permanent bonuses while wielding a halberd."
+
+[sub_resource type="Resource" id="Resource_xc5rf"]
+script = ExtResource("3_x4vsn")
+attack_range = 6.0
+
+[sub_resource type="Resource" id="Resource_ga0fu"]
+script = ExtResource("2_n8lit")
+skill_id = &"halberd_passive_2"
+display_name = "Commanding Reach"
+skill_type = 2
+weapon_category = 3
+prerequisite_skill_id = &"halberd_basic_1"
+required_weapon_level = 15
+passive_stats_per_rank = SubResource("Resource_xc5rf")
+description = "Passive cultivation art granting permanent bonuses while wielding a halberd."
+
+[sub_resource type="Resource" id="Resource_t1xln"]
+script = ExtResource("3_x4vsn")
+physical_damage = 6.0
+crit_damage = 0.1
+
+[sub_resource type="Resource" id="Resource_bthr8"]
+script = ExtResource("2_n8lit")
+skill_id = &"halberd_passive_3"
+display_name = "Warlord Ferocity"
+skill_type = 2
+weapon_category = 3
+prerequisite_skill_id = &"halberd_basic_1"
+required_weapon_level = 25
+passive_stats_per_rank = SubResource("Resource_t1xln")
+description = "Passive cultivation art granting permanent bonuses while wielding a halberd."
+
+[sub_resource type="Resource" id="Resource_go75l"]
+script = ExtResource("3_x4vsn")
+physical_damage = 7.5
+defense = 4.0
+
+[sub_resource type="Resource" id="Resource_635sq"]
+script = ExtResource("2_n8lit")
+skill_id = &"halberd_advanced_1"
+display_name = "Sky-Rending Halberd Arc"
+skill_type = 3
+weapon_category = 3
+prerequisite_skill_id = &"halberd_active_1"
+required_weapon_level = 20
+max_rank = 3
+spiritual_energy_cost = 46.0
+cooldown = 6.6
+damage_coefficient = 2.7
+passive_stats_per_rank = SubResource("Resource_go75l")
+vfx_type = &"halberd_advanced"
+description = "Advanced halberd secret art blending passive mastery and active burst."
+
+[sub_resource type="Resource" id="Resource_5oayh"]
+script = ExtResource("3_x4vsn")
+skill_effectiveness = 0.08
+
+[sub_resource type="Resource" id="Resource_0bxkq"]
+script = ExtResource("2_n8lit")
+skill_id = &"halberd_advanced_2"
+display_name = "Quake Thrust Combo"
+skill_type = 3
+weapon_category = 3
+prerequisite_skill_id = &"halberd_active_1"
+required_weapon_level = 30
+max_rank = 3
+spiritual_energy_cost = 48.0
+cooldown = 7.0
+damage_coefficient = 2.85
+passive_stats_per_rank = SubResource("Resource_5oayh")
+vfx_type = &"halberd_advanced"
+description = "Advanced halberd secret art blending passive mastery and active burst."
+
+[sub_resource type="Resource" id="Resource_qwd3y"]
+script = ExtResource("3_x4vsn")
+physical_damage = 14.0
+defense = 10.0
+
+[sub_resource type="Resource" id="Resource_fmswe"]
+script = ExtResource("2_n8lit")
+skill_id = &"halberd_ultimate"
+display_name = "Heavenly Halberd Formation"
+skill_type = 4
+weapon_category = 3
+prerequisite_skill_id = &"halberd_advanced_1"
+required_weapon_level = 35
+max_rank = 3
+spiritual_energy_cost = 74.0
+cooldown = 11.2
+damage_coefficient = 3.6
+passive_stats_per_rank = SubResource("Resource_qwd3y")
+vfx_type = &"halberd_ultimate"
+description = "Supreme ultimate technique of the Halberd Dao."
+
+[resource]
+script = ExtResource("1_asxyf")
+weapon_category = 3
+tree_name = "Halberd Cultivation Skill Tree (Kích Đạo)"
+skills = Array[ExtResource("2_n8lit")]([SubResource("Resource_pqw7u"), SubResource("Resource_th38j"), SubResource("Resource_5ia01"), SubResource("Resource_cxrk8"), SubResource("Resource_kh4hc"), SubResource("Resource_qrubw"), SubResource("Resource_nolev"), SubResource("Resource_ga0fu"), SubResource("Resource_bthr8"), SubResource("Resource_635sq"), SubResource("Resource_0bxkq"), SubResource("Resource_fmswe")])

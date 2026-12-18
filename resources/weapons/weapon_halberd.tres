@@ -1,0 +1,53 @@
+[gd_resource type="Resource" script_class="WeaponData" format=3]
+
+[ext_resource type="AudioStream" path="res://assets/audio/sfx/sfx_halberd.wav" id="1_hhl0x"]
+[ext_resource type="Script" path="res://scripts/equipment/equipment_stats.gd" id="2_n4cp5"]
+[ext_resource type="Texture2D" path="res://assets/weapons/icons/halberd_icon.png" id="3_rap7y"]
+[ext_resource type="Script" path="res://scripts/weapons/weapon_data.gd" id="4_elpn4"]
+[ext_resource type="Texture2D" path="res://assets/weapons/sheets/halberd_sheet.png" id="5_e7oyn"]
+
+[sub_resource type="Resource" id="Resource_j7rbs"]
+script = ExtResource("2_n4cp5")
+physical_damage = 36.0
+magical_damage = 14.0
+crit_damage = 0.2
+attack_range = 14.0
+defense = 10.0
+hp_bonus = 60
+
+[sub_resource type="Resource" id="Resource_euyc4"]
+script = ExtResource("2_n4cp5")
+physical_damage = 4.2
+defense = 1.2
+hp_bonus = 8
+
+[resource]
+script = ExtResource("4_elpn4")
+weapon_id = &"halberd_heaven"
+display_name = "Heaven Splitter Halberd"
+vn_name = "Phương Thiên Kích"
+category = 3
+attack_pattern = 3
+base_rarity = 2
+element = 5
+base_cooldown = 0.56
+active_delay = 0.09
+active_duration = 0.22
+reach = 54.0
+hitbox_width = 48.0
+hitbox_depth = 42.0
+knockback_force = 120.0
+projectile_index = 2
+projectile_speed = 310.0
+projectile_range = 210.0
+base_stats = SubResource("Resource_j7rbs")
+growth_per_level = SubResource("Resource_euyc4")
+special_ability_names = PackedStringArray("Heaven Splitter", "Crescent Sweep", "Heavenly Halberd Formation")
+active_skill_energy_cost = 36.0
+active_skill_cooldown = 4.8
+active_skill_damage_mult = 2.15
+icon_texture = ExtResource("3_rap7y")
+spritesheet_texture = ExtResource("5_e7oyn")
+attack_sfx = ExtResource("1_hhl0x")
+vfx_tint = Color(0.82, 0.56, 1, 1)
+description = "Commanding polearm combining alternating wide crescent sweeps and piercing thrusts for dominant crowd control."

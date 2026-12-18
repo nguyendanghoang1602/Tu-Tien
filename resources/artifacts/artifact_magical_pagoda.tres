@@ -1,0 +1,43 @@
+[gd_resource type="Resource" script_class="ArtifactData" format=3]
+
+[ext_resource type="Script" path="res://scripts/equipment/equipment_stats.gd" id="1_fk0g0"]
+[ext_resource type="Texture2D" path="res://assets/artifacts/magical_pagoda_icon.png" id="2_cqcss"]
+[ext_resource type="Script" path="res://scripts/artifacts/artifact_data.gd" id="3_h1plf"]
+[ext_resource type="Texture2D" path="res://assets/artifacts/magical_pagoda_sheet.png" id="4_1i33u"]
+
+[sub_resource type="Resource" id="Resource_w4a25"]
+script = ExtResource("1_fk0g0")
+defense = 2.0
+hp_bonus = 10
+max_spiritual_energy = 4.0
+
+[sub_resource type="Resource" id="Resource_1xf7m"]
+script = ExtResource("1_fk0g0")
+defense = 22.0
+hp_bonus = 100
+max_spiritual_energy = 45.0
+skill_effectiveness = 0.08
+
+[resource]
+script = ExtResource("3_h1plf")
+artifact_id = &"artifact_magical_pagoda"
+display_name = "Golden Suppression Pagoda"
+vn_name = "Trấn Yêu Bảo Tháp"
+category = 3
+active_behavior = 3
+base_rarity = 3
+element = 5
+passive_stats = SubResource("Resource_1xf7m")
+growth_per_level = SubResource("Resource_w4a25")
+active_name = "Heavenly Suppression Field"
+active_energy_cost = 45.0
+active_cooldown = 8.0
+active_power = 42.0
+active_radius = 110.0
+icon_texture = ExtResource("2_cqcss")
+spritesheet_texture = ExtResource("4_1i33u")
+aura_color = Color(1, 0.8, 0.34, 1)
+orbit_radius = 34.0
+orbit_speed = 1.4
+passive_description = "Ancient golden pagoda bolstering defense, spiritual reserve, and area control."
+active_description = "Drops a golden suppression formation that pulses heavy spiritual pressure over a wide area."

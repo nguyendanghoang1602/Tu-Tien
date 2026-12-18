@@ -1,0 +1,19 @@
+[gd_resource type="Resource" script_class="CombinationData" format=3]
+
+[ext_resource type="Script" path="res://scripts/progression/combination_data.gd" id="1_weef3"]
+
+[resource]
+script = ExtResource("1_weef3")
+combo_id = &"combo_piercing_wheel_formation"
+display_name = "Piercing Wheel Formation"
+vn_name = "Phá Thiên Luân Trận"
+required_weapon_category = 2
+required_artifact_category = 7
+spiritual_energy_cost = 66.0
+cooldown = 10.5
+damage_coefficient = 2.9
+radius = 136.0
+projectile_index = 2
+formation_vfx_index = 1
+tint_color = Color(0.74, 0.54, 1, 1)
+description = "Spear + Magical Wheel: Launches piercing lance streaks synced with spinning celestial dharma blades."
